@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "overall": "過去24時間に大きな新発表はありませんでしたが、先週は「常駐型エージェントが月20ドル台の一般プランに降りてきた週」でした。",
+  "articles": [
+    {
+      "id": "chatgpt-dots-plus",
+      "title": "ChatGPTの常駐エージェント「Dots」がPlusに拡大",
+      "summary": "12月2日、OpenAIは常駐型エージェント「Dots」をChatGPT Plus（月20ドル）にも開放した。日本を含む対応地域の18歳以上のPlusユーザーが追加料金なしで使える。これまでPro（月100ドル）以上が対象だった。専用のクラウドPC上で動き、GmailやGoogleドライブ、Slackなどと連携して、メールの下書きや予定管理、資料作成などをチャットを閉じた後も進める。「Activity」ビューで実行中・予定中のタスクを確認でき、1Passwordに保存した認証情報を使ったサイトへのログインにも対応した。",
+      "whyItMatters": "裏で働き続けるエージェントが月20ドル台の一般プランに降りてきた。特別なものではなくなりつつある。",
+      "sourceName": "GIGAZINE",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20261203-openai-dots-for-chatgpt-plus"
+    },
+    {
+      "id": "gemini-tasks-free",
+      "title": "Gemini Tasksが190の国と地域で無料に",
+      "summary": "Googleは12月2日、バックグラウンドで動くエージェント機能「Gemini Tasks」の無料提供を、従来の6か国から190の国と地域に広げた。日本は11月17日から無料対象。18歳以上で個人のGoogleアカウント、履歴設定オンが条件。無料枠は同時に最大15タスク、スケジュールは最大10件まで。",
+      "whyItMatters": "無料で常駐エージェントを試せるようになり、毎朝のニュース配信などを自分で動かせる。",
+      "sourceName": "Chrome Geek",
+      "sourceUrl": "https://www.chromegeek.com/gemini-tasks-free-190-countries/"
+    },
+    {
+      "id": "claude-apple-watch",
+      "title": "ClaudeがApple Watchに対応",
+      "summary": "Anthropicは12月1日、ClaudeをApple Watchで使えるようにした。無料を含む全プランが対象。watchOS 26以降と最新のClaude iOSアプリが必要。手首から音声会話を始めたり、最近のチャットを続けたりできるほか、Claudeがツールを使うときの承認リクエストにも腕時計から応えられる。",
+      "whyItMatters": "外出先で承認だけ済ませたいときに便利で、エージェントの操作が手首に降りてきた。",
+      "sourceName": "ETV Bharat",
+      "sourceUrl": "https://www.etvbharat.com/en/technology/claude-for-apple-watch-anthropic-how-to-setup-claude-for-apple-watch-apple-watchos-26-apple-enn26120401861"
+    },
+    {
+      "id": "claude-code-subagents",
+      "title": "Claude Codeデスクトップ版、実行中のサブエージェントに指示できるように",
+      "summary": "12月4日の更新で、Claude Codeのデスクトップアプリから、実行中のサブエージェントにメッセージを送って途中で方向転換させられるようになった。最初からやり直す必要がない。目標が未達成の理由を説明するカードの追加や、Windowsでのワークツリー作成の約35%高速化なども含まれる。",
+      "whyItMatters": "長時間の開発タスクで途中の軌道修正がしやすくなり、エージェントとの協業が現実的になった。",
+      "sourceName": "Daily AI Brief",
+      "sourceUrl": "https://dailyaibrief.com/news/claude-code-desktop-steer-running-subagents-UhF9oqPD"
+    },
+    {
+      "id": "copilot-workspaces",
+      "title": "Microsoft 365 Copilot Workspacesが12月に展開、記憶機能「Work IQ」を搭載",
+      "summary": "Microsoftは12月中に、Copilot Workspacesを世界展開する。プロジェクトの資料や文脈をチームで共有する場で、Copilotが作業内容や好み、繰り返しの指示を記憶する「Work IQ」により、毎回同じ説明を繰り返す必要がなくなる。Researcher・Analyst・Designerの個別エージェント選択は、タスクを伝えるだけでCopilotが適切な機能を使い分ける一つのエージェント型チャットに統合される（Frontierプレビューから開始）。",
+      "whyItMatters": "エージェントが文脈を覚えることで、毎回ゼロから説明する手間が減る。",
+      "sourceName": "GEroundtable",
+      "sourceUrl": "https://geroundtable.com/copilot-workspaces-memory-december/"
+    },
+    {
+      "id": "gemini-4-live",
+      "title": "Gemini 4 Live：音声応答が0.39秒に、翻訳は70言語以上",
+      "summary": "Googleは12月2日、リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表した。最初の音声までの待ち時間が0.39秒で、従来の3倍以上速いとしている。Live Translateは70以上の言語でライブ通訳ができる。",
+      "whyItMatters": "音声でのやり取りが中心の人ほど違いを感じやすい、エージェントの応答速度の大きな前進。",
+      "sourceName": "Arrow AI",
+      "sourceUrl": "https://arrow-ai.us/blog/ai-news-december-2026/"
+    },
+    {
+      "id": "agent-prompts-6",
+      "title": "貼るだけの指示文6本でエージェントを作る（日本語の実践記事）",
+      "summary": "日本語の実践記事が、プログラミングなしでAIエージェントを作る方法を3社で比較している。ChatGPTでは「毎朝8時に、生成AIの新しいニュースを3本選んで、1本1行で要約して届けてください。出典のURLも付けてください。」という1文を送ると24.4秒で定期タスクが設定できた、と報告されている。記事にはニュース配信、メール返信の下書き、議事録の表化、価格の見張り、日報、翌日の予定確認という、そのまま貼れる指示文6本が載っている。同じ1文ではClaudeは途中で止まり、Geminiは断ったという結果も紹介されている（筆者による2026年11月30日の実測）。",
+      "whyItMatters": "1文貼るだけで定期タスクが作れる具体例で、エージェントを初めて動かすときの入り口になる。",
+      "sourceName": "AInformation",
+      "sourceUrl": "https://ainformation.jp/article/21477"
+    }
+  ]
+}
