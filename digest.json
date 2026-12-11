@@ -1,1 +1,70 @@
-{"articles":[{"id":"claude-duet-ga","sourceName":"Anthropic（Claude公式チェンジログ）","sourceUrl":"https://claude.com/changelog/claude-duet-out-of-research-preview","summary":"Anthropicは12月10日、メールやカレンダーなど接続したツールを自分で確認し、頼まれなくてもタスクを拾って進める常駐エージェント「Claude Duet」の研究プレビュー終了を発表した。iOS・Android・Mac・Webで、Pro／Max／Ultra／Teamプラン向けに待機リストなしで使える（EEA・英国・スイスは除く）。Teamプランでは12月17日に自動で有効化され、オーナーは前倒し有効化や無効の維持も選べる。プレビュー期間の学びとして、仕事を最後まで仕上げる割合を増やし、割り込みを減らし、動作の可視化を強めたという。メール送信や購入など重要な操作の前には確認を挟む設計。","title":"Claude Duetが研究プレビューを卒業—待機リストなしでPro／Max／Ultra／Teamへ","whyItMatters":"試し方：Claudeの有料プランを持っていれば、まずメールとカレンダーを接続して朝のブリーフィングから任せるのが入りやすい。自動で動く分、「送信・購入は確認必須」の境界を最初に確認しておくと安心。"},{"id":"google-ai-ultra-third-party-agents","sourceName":"Google 公式ブログ","sourceUrl":"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/","summary":"Googleは12月9日、個人向けGoogle AI Ultra加入者が、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piの7つの外部コーディングエージェント内でGemini 4モデルを使えるパイロットを開始した（2027年1月9日まで）。外部ツール用に月ごとの別枠が用意され、AntigravityやGeminiアプリ側の上限には影響しない。接続は推論のみの権限で、GmailやDriveなどへのアクセスは渡らない。WorkspaceやUltra for Business、Pro／Plusプランは対象外。","title":"Google AI Ultraプランが他社のコーディングエージェントでも使えるように—30日間のパイロット","whyItMatters":"「プランは買った会社のツールでしか使えない」壁が崩れ始めた。Ultra加入者なら、普段のコーディングエージェントのモデル選択でGemini 4 Neon等を試せる。ただし枠の大きさは非公開で、パイロット終了後の継続も未定なので、常用の前提にはしないこと。"},{"id":"claude-async-tools-ga","sourceName":"Anthropic（Claude公式）","sourceUrl":"https://claude.com/resources/articles/async-tools","summary":"Anthropicは12月9日、Messages APIでasync toolsを一般提供し、Claude Managed Agents（公開ベータ）でも使えるようにした。ビルドやテストなど時間のかかるツール呼び出しに対し、アプリ側がまず「実行中」と返し、結果は後から送れる。その間Claudeは別の作業を進めたり、ユーザーへの返信をしたりできる。対象はClaude Opus 4.8以降のモデル。","title":"Claudeの「async tools」が一般提供—遅いツール実行中も作業を止めない","whyItMatters":"エージェントの待ち時間がそのまま全体の停止になる問題への直接の対策。自分でエージェントを組む場合、長時間のテストや外部ジョブを「投げて、他を進めて、結果を後で受け取る」形に設計し直す価値がある。"},{"id":"github-issue-artifacts-ga","sourceName":"GitHub Changelog（公式）","sourceUrl":"https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/","summary":"GitHubは12月10日、エージェントが作った計画・調査・HTMLモックアップなどをIssueに直接添付できるIssue artifactsの一般提供を発表した。全画面表示に対応し、GitHub Copilotアプリ内ではHTML成果物の作成・編集・閲覧も可能。他のコーディングエージェントや開発ツールからも、GitHub CLIの「gh issue artifact」コマンドで作成・編集・一覧・閲覧・ダウンロード・削除ができる。GitHub Free／Team／Enterprise Cloudで利用可能。","title":"GitHubのIssue artifactsが一般提供—エージェントの成果物をIssueに直接添付","whyItMatters":"エージェントの成果物がチャット履歴に埋もれず、Issueという作業の単位に残るようになる。Copilot以外のエージェントでもCLI経由で同じ置き場を使えるので、「計画はIssueに添付してから実装」の流れを試しやすい。"},{"id":"mazda-astra-agent-teams","sourceName":"OpenAI 公式（事例紹介）","sourceUrl":"https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/","summary":"誰が：マツダの衝突安全・空力チームが、OpenAIのエンジニアと組んでAstraを車両開発に使った事例（12月9日公開）。何に使って：マツダの設計・シミュレーション指針をCodexのスキルに落とし込み、Astraが形状変更→メッシュ作成→衝突シミュレーションのループを自律実行。どう役立ったか：衝突吸収部品は数十回の試行で、軽量化しつつエネルギー吸収がほぼ2倍になる形状をシミュレーション上で発見。一方、前面パネルは局所的には12.8%改善したのに、車両全体の高精度シミュレーションでは空気抵抗が増加。そこで担当領域を分けた4エージェント×4チーム編成に切り替え、2017年型CX-5で推定9.3%の抵抗低減案を得た（いずれも実車試験ではなくシミュレーション結果）。","title":"活用事例：マツダ×OpenAI、部品の最適化が全体を悪化させた—4チーム×4エージェントで車両全体を最適化","whyItMatters":"参考ポイント：部分だけを最適化すると全体が悪化することがある。エージェントに任せるときは「評価する範囲」を最初に決め、全体への影響を測る検証ステップを別に用意すること。自社の指針をスキルとして渡してから自律ループを回す進め方も真似しやすい。"},{"id":"zenn-conference-office-agents","sourceName":"Zenn（活用記事）","sourceUrl":"https://zenn.dev/udon_dev/articles/conference-office-claude-code-october","summary":"誰が：研究室所属の学生が、参加者約300人・発表123件の国際学会の運営システムを、Claude CodeとCodexと一緒に1人で構築・運用した事例（Zenn記事）。何に使って：問い合わせメールを5分ごとに読み取り、Geminiが日本語の題目・期限・要約・やることと返信下書きを作って管理画面のTo Doに並べる仕組みや、ホテル申込み、寮の割り当て、名札印刷、領収書のAI読み取りまでをシステム化。どう役立ったか：チャットに流れて消えていた対応状況が一覧化され、1人でも本番を持ち続けられた。工夫として、AIが「既存To Doの続き」と判断しても既存記録は書き換えさせず提案だけに留める、不明な日付・金額は下書きに空欄で残させる、全体の一時停止スイッチを用意するなど、本番を壊さない決めごとを徹底している。","title":"活用事例：学生1人がClaude CodeとCodexで国際学会の事務局を回した—メールはTo Do化、外部入力は書き換え禁止","whyItMatters":"参考ポイント：外部から届くメール等の入力をAIに処理させる場合、「提案はよいが既存データの書き換えは禁止」という線引きが効く。不明点を勝手に埋めさせず空欄にさせる指示も、事務作業の自動化でそのまま使える。"},{"id":"note-claude-code-craftsman-harness","sourceName":"note（活用記事）","sourceUrl":"https://note.com/work8888/n/n0e3e6cbc1118","summary":"誰が：企業の現場へのAI導入を支援する著者が、マーケティング内製化の文脈で紹介したClaude Codeの使い方（note記事、12月9〜10日頃）。何に使って：役割・見る所・やってはいけない事・使うモデルを書いた1枚のファイル（サブエージェント定義）に「営業事務の鈴木さん」のように名前を付け、同じ型の調べ物を安いモデルの分身に手分けさせる。どう役立ったか：1件だけなら上位モデルに背景を話すだけで足りるが、同じ型を何十・何百件と回すなら、育てた職人を分身させる方が安く速く品質も揃うという。ダメ出しは上位モデルにまとめて渡し、どの職人のファイルに学びを足すか振り分けさせることで、1回の指摘が分身全員に効く。","title":"活用事例：Claude Codeの「職人」を名前で育てて分身させる—同じ型の仕事は安いモデルで何十件も回す","whyItMatters":"参考ポイント：判断基準は「同じ型の仕事を何件回すか」。繰り返し作業があるなら、役割ファイルに名前を付けて1人育て、指摘は本体ファイルに戻す運用が効く。記事には貼るだけで職人を作れる指示文も載っている。"},{"id":"grab-analytics-agents-exam","sourceName":"Enterprise AI Case Studies（事例集）","sourceUrl":"https://case-studies.ai/case-studies/engineering-and-research/ER-155-analytics-agents-grab/","summary":"誰が：東南アジアのスーパーアプリGrabが、社内のデータ分析エージェントを運用する事例（12月9日更新の事例集）。何に使って：社員がSlackで自然言語の質問を投げると、エージェントが認証済み指標とアナリストが書いた文脈ドキュメントを根拠に回答し、指標コメントの定型文も書く。どう役立ったか：データ取得の90%が人手なしで回答され、アナリストの閉じたチケットに占める機械的作業は44%から30%に低下。鍵は評価で、アナリスト自身が正解と出典を定めた試験問題を作り、エージェントの正答率を4か月で15.1%から91.4%まで引き上げた（試験とモデル双方が変わっているため単純比較ではない点も明記）。文脈や試験への変更提案は、必ずアナリストが承認してから反映する。","title":"活用事例：Grabのアナリストはエージェントを「試験」で採点する—正答率15.1%から91.4%へ","whyItMatters":"参考ポイント：エージェントの品質は「感触」ではなく、担当者が作った試験問題と正答率で測ると改善が回る。AI自身に自分の教材を書き換えさせず、変更は人が承認する形にすると、点数だけ上がるごまかしを防げる。"}],"date":"2026-12-11","overall":"「頼まれなくても動く」常駐エージェントの一般提供が相次ぎ、同時にプランや成果物を他社のエージェントへ持ち出せる開放も進んだ日。活用事例では、部分最適の落とし穴や「試験で採点する」運用など、任せた後の検証設計が共通テーマになった。"}
+{
+  "date": "2026-12-12",
+  "overall": "常駐エージェントの国・連携先の拡大（Muse韓国、Instagram連携）と、エージェントの実行効率を上げる地味だが効く更新（Copilotのプログラム的ツール呼び出し、Claude Codeのワークフロー再開、Geminiの音声文字起こし）が並んだ日。活用事例では「任せる範囲と人が握る範囲の線引き」と「ルールファイルを置く」運用が共通テーマ。",
+  "articles": [
+    {
+      "id": "meta-muse-korea-instagram",
+      "title": "【新機能】MetaのMuseが韓国で正式開始—Instagramの保存投稿から週末プラン、DM下書きも",
+      "summary": "Metaは12月10日、個人向けAIエージェント「Muse」を韓国で正式開始した（iOS/Android/Web、基本無料）。Instagramで保存した飲食店・カフェ投稿から週末の外出プランを提案したり、DMを確認して返信下書きを作ったりできる。InstagramのDM画面から直接Museに頼む機能や、投稿を共有して買い物先を探させる機能は「近く追加」予定で、時期は未定。現地の買い物・旅行・配達などのパートナー連携も開始時点から並ぶ。",
+      "whyItMatters": "試し方：保存投稿→週末プランのように「既に溜めた興味」を入力にする使い方は、博多・天神の飲食店まとめにも応用できる発想。DM連携は便利な分、どこまで読ませるかの権限設定を最初に確認すること。",
+      "sourceName": "Seoul Economic Daily（報道）",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/10/meta-launches-ai-agent-muse-in-korea-with-instagram"
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "title": "【新機能】Gemini Transcribe 1／Live 1—最大8時間の録音を一括文字起こし、音声エージェント向けも",
+      "summary": "Googleは12月10日、音声文字起こし専用モデル2種を発表した。Transcribe 1は最大8時間の録音を単語単位のタイムスタンプ付きで処理し、15分未満なら最大8人の話者を分離、カスタム用語を最大1,000語登録できる。Transcribe Live 1はリアルタイムの音声エージェントや電話（8kHz）向け。外部評価の単語誤り率は2.2%／2.6%とGoogleが引用。Gemini API・AI Studio・Geminiアプリ・YouTube自動字幕へ順次展開。",
+      "whyItMatters": "試し方：長い会議・講義録音を分割せず投げられるので、議事録パイプラインの前処理が単純になる。人名・店名などの固有名詞はカスタム用語に登録してから比べると精度差が見えやすい。",
+      "sourceName": "KEN TECH TIMES（Google公式ブログを引用）",
+      "sourceUrl": "https://kentechtimes.com/en/articles/2026-12-11-gemini-transcription-models/"
+    },
+    {
+      "id": "copilot-programmatic-tool-calling",
+      "title": "【新機能】GitHub Copilotが「ツール呼び出しのプログラム」を自分で書く—往復を減らす公開プレビュー",
+      "summary": "GitHubは12月10日、Copilot CLI／アプリ／VS Code／SDKで programmatic tool calling の公開プレビューを開始した（全プラン、既定オフ・オプトイン）。モデルが短いJavaScriptを書き、run_program経由で依存する呼び出しの連結・ループ・大きな出力の絞り込みをまとめて実行し、最終結果だけを返す。プログラムは制限付き環境で動き、ファイル・ネットワーク・シェルへの直接アクセスはなく、各呼び出しは従来の許可・サンドボックスを通る。",
+      "whyItMatters": "試し方：VS Codeなら設定 chat.copilot.programmaticToolCalling.enabled を有効化し、「全ファイルから条件に合うものだけ抜く」ような定型の多段作業で往復とトークンの減り方を比べる。ベンチマークは未公表なので効果は自分の作業で測ること。",
+      "sourceName": "GitHub Changelog（公式）",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    {
+      "id": "claude-code-workflow-resume",
+      "title": "【新機能】Claude Code v2.1.345—失敗・停止したワークフローを途中から再開（完了済みは再実行しない）",
+      "summary": "Claude Code v2.1.345（12月10日）で、/workflows で p を押すと失敗・停止したワークフローを再開できるようになった。完了済みエージェントは再実行されず、未完了の所から続く。管理者向けのWeb取得許可・サンドボックス除外制限や、リクエスト単位のコスト計測も追加。なお12月11日時点ではnpmの latest はまだ v2.1.341 で、2.1.345は next タグという指摘があるため、手元の版を確認してから試すこと。",
+      "whyItMatters": "試し方：複数サブエージェントを回す長い作業ほど、途中失敗で全部やり直す損失が大きい。再開できる前提なら、ワークフローを大きめに切っても怖さが減る。",
+      "sourceName": "DevelopersIO（クラスメソッド、更新解説）",
+      "sourceUrl": "https://dev.classmethod.jp/en/articles/20261211-cc-updates-v2-1-345/"
+    },
+    {
+      "id": "bilcom-36-ai-buddies",
+      "title": "活用事例：ビルコムの「AIバディ」36体—任せる／協業する／人にしかできない、の3分類で記者面会が約3倍に",
+      "summary": "誰が：PR・マーケティング支援のビルコム（12月11日記事）。何に使って：Claude Code／Coworkとスキルで、部門・役職ごとに細分化した36体のAIバディを運用。23年分のマニュアルや知見を下敷きにし、競合調査や配信先リスト作成は任せ、戦略は壁打ちで協業し、関係づくりは人が担うと業務を3分類。営業のカレンダーを見て初回商談のHTML提案書とトーク案を先回りで用意する使い方も。どう役立ったか：メディア記者との面会が導入前6月の39件から7〜9月は月平均116件へ約3倍。利用率の低いバディは「退社」させるなど月次で見直す。",
+      "whyItMatters": "参考ポイント：万能な1体ではなく「役職で分けた複数体＋名前」で覚えやすくし、使われないものは廃止する運用まで含めて設計している点。個人でも、仕事を3分類してからエージェントに渡すと任せ過ぎを防げる。",
+      "sourceName": "Web担当者Forum（導入事例取材）",
+      "sourceUrl": "https://webtan.impress.co.jp/e/2026/12/11/53661"
+    },
+    {
+      "id": "claude-code-accounting-one-night",
+      "title": "活用事例：小さな会社の会計アプリに一晩で7機能—「足りない所を洗い出させる→決め事を渡して作らせる」2段の頼み方",
+      "summary": "誰が：自作の会計アプリを持つ小さな会社の経営者（note記事、12月上旬）。何に使って：Claude Codeにまず音声で「法人向けに足りない機能を提案して」と頼み、コードを読んで根拠ファイル・行番号付きの表と7案を出させ、「全て実装して」と返した。どう役立ったか：資金繰り表、見込み売上、明細CSV取り込み、月次損益など7機能を同じ夜に本番投入。最初の変更は11ファイル・1,199行追加で計算テスト27本が通過。CLAUDE.mdに「請求書発行・課金はしない」等の決め事を書いて毎回の言い直しを省く工夫も紹介。",
+      "whyItMatters": "参考ポイント：いきなり作らせず「現状調査と提案→承認→実装」の2段にすると、提案の質を人が見てから進められる。自分のアプリや家計ツールでも同じ頼み方がそのまま使える。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/samurai_worker/n/naee95c082cae"
+    },
+    {
+      "id": "agency-client-workspace-rules",
+      "title": "活用事例：マーケティング代理店の「クライアント別ワークスペース＋1枚のルールファイル」—承認は必ず人が",
+      "summary": "誰が：マーケティング代理店の実務者（12月9日記事）。何に使って：Claude／ChatGPTにクライアントごとのプロジェクトを作り、トーンや禁止事項を書いた1枚のルールファイルを指示に入れ、資料フォルダを接続。調査、初稿、SNS投稿、レポート所見の4仕事をエージェントに任せる。どう役立ったか：ブリーフ探しやルールの貼り直し、承認待ちの追いかけといった「作業の間の時間」を回収できるという。ただし顧客に見せる前の承認は必ず名前のある担当者が行う線引きを徹底。",
+      "whyItMatters": "参考ポイント：案件・相手ごとにプロジェクトとルールファイルを分ける形は、個人の副業や店舗まとめでも真似しやすい。「下書きまでがエージェント、送信・公開は人」の境界を最初に決めるのが要点。",
+      "sourceName": "Clever Bean（活用ガイド）",
+      "sourceUrl": "https://cleverbean.ai/guides/ai-agents-for-marketing-agencies"
+    },
+    {
+      "id": "hermes-agent-telegram-brief",
+      "title": "活用事例：Hermes Agentを自宅PCに常駐させ、Telegramから指示して毎朝ブリーフを受け取る",
+      "summary": "誰が：プログラミング未経験からAI駆動開発を始めた個人開発者（日本語実践記事、12月上旬）。何に使って：自分のPCにHermes Agentを無料で入れ、スマホのTelegramから「今日のタスクを教えて」と指示したり、内蔵cronで毎朝のモーニングブリーフを決めた時間に届けさせたりする。LINE連携、Obsidian連携、24時間稼働させたい場合のクラウド／VPS比較、安全設定まで実画面で解説。どう役立ったか：休憩中にソファから自宅PCのエージェントに仕事を頼める形ができ、クラウド型常駐エージェントとは別に「手元の機械で動かす」選択肢を示している。",
+      "whyItMatters": "参考ポイント：常駐エージェントは大手のクラウド型だけでなく自前運用も現実的になってきた。ただし乗っ取られた時の影響範囲が大きいので、権限と安全設定を先に読んでから小さく試すこと。",
+      "sourceName": "AI HACKS（活用記事）",
+      "sourceUrl": "https://ai-hacks.jp/hermes-agent/"
+    }
+  ]
+}
