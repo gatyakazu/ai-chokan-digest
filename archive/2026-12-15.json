@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "overall": "12月14日は3社そろって「チャットを開かなくても働く／モードを選ばなくてよい」方向へ一歩進んだ日。Googleは常駐型Gemini agentと通話後も続くGemini Live、OpenAIはChatとWorkの統合とCodexとの利用枠共通化、Anthropicはホーム画面ウィジェット生成を出した。活用事例側は、役割分担・照合・失敗記録など「任せ方の設計」で成果が決まる話が共通する。",
+  "articles": [
+    {
+      "id": "gemini-agent-and-live-dec14",
+      "title": "【新機能】Gemini agentが個人向けに開始、Gemini Liveは切断後も作業継続—ただし日本はまだ対象外",
+      "summary": "Googleは12月14日、個人向けの新しいGemini agentを米国・カナダ・オーストラリア・韓国で無料提供開始した。Agentタブの1つの継続会話に質問・計画・裏側の用事が同居し、朝に優先事項や予定の衝突、受信トレイの重要更新をまとめ、日中は未払い請求やダブルブッキングなど必要な時だけ知らせる。送信や購入など重要操作は音声／1タップ承認が必要。あわせてGemini Liveもエージェント化し、複数の依頼を並行処理し、通話を切って画面をロックしても接続アプリやWebで作業を続けて完了通知を送る（70以上の言語、Android／iOS）。日本でのGemini agent開始時期は未発表で、来年初めに他国へ拡大予定とされている。",
+      "whyItMatters": "試し方：日本ではまだAgentタブは使えない前提で、Gemini Live側で「話しながら複数の用事を渡し、切断後に結果を受け取る」形が来ているか確認するのが現実的。朝ブリーフ＋必要な時だけ通知という設計は、自分の朝刊ダイジェスト運用の参考にもなる。",
+      "sourceName": "Google公式ブログ",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "id": "chatgpt-chat-work-merge-shared-allowance",
+      "title": "【新機能】ChatGPTのChatとWorkが統合、Codexと利用枠も共通化—Instantは枠外",
+      "summary": "OpenAIは12月14日、ChatGPTのChatタブとWorkタブを1つの会話体験に統合し始めた。スライド作成・サイト構築・クラウドファイル・内蔵ブラウザなどのエージェント道具が通常会話に入り、高い推論への切り替えもChatGPT側が判断する。Proから開始し、Plus・Businessへ今週中、Enterpriseは今後数週間で展開予定。あわせてPlus・Pro・BusinessではChatGPTとCodexがトークン換算の1つの利用枠を共有するようになった（同日開始のMac操作機能Skydiveも同じ枠を消費）。一方、通常のInstantテキスト会話はその枠を消費しないと報じられている。",
+      "whyItMatters": "試し方：モード選びが消える代わりに「重い作業は全部同じ財布」になる。Codexを多用する週はChatGPT側の高い推論・画像・音声も同じ枠を減らすので、Settings→Usageで残量とリセット時刻を見て配分する習慣が要る。軽い相談はInstantで済ませるのが節約になる。",
+      "sourceName": "explainx.ai（OpenAI発表・ヘルプを整理した報道）",
+      "sourceUrl": "https://explainx.ai/blog/chatgpt-chat-and-work-merge-shared-usage-allowance-codex-pro-rollout-december-2026"
+    },
+    {
+      "id": "claude-home-screen-widgets-auto",
+      "title": "【新機能】Claudeがスマホのホーム画面ウィジェットを生成（ベータ）—Enterpriseにはモデル自動選択Autoも",
+      "summary": "Anthropicは12月14日、Claudeアプリで作るカスタムホーム画面ウィジェットをベータ開始した。Pro・Max・Ultra向けで、iOS／iPadOS 26.4以降またはAndroid 12以降が必要。チャットで欲しいウィジェットを説明すると生成され、接続したアプリ1つや承認したWebサイトの情報を表示し、アプリを閉じていても通常15〜60分ごとに更新する（例：次の会議の準備カード、発売カウントダウンと残タスク）。作成・編集や更新はプランの利用枠を消費し、共有はまだ不可、健康・金融系の多くは非対応。同日、Claude Enterprise向けには管理者が有効化するAutoもベータ開始し、最初のメッセージからHaiku／Sonnet／Opusと推論の強さを自動で振り分ける。",
+      "whyItMatters": "試し方：Androidなら「次の予定＋準備メモ」や「残タスク付きカウントダウン」のような、見るだけで済む小さなカードから1つ作るのが入りやすい。更新のたびに利用枠を使う点と、接続できるのが1アプリまでという制約を先に押さえること。",
+      "sourceName": "Neowin（報道、Anthropic発表を引用）",
+      "sourceUrl": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/"
+    },
+    {
+      "id": "claude-code-office-automation-8tasks",
+      "title": "活用事例：経理・事務8業務をClaude Codeで自動化し4時間5分→12分—型は「きっかけ・台帳・指示ファイル・照合」",
+      "summary": "誰が：営業×AIの事業者・佐々木優希氏が自社で実際に動かしている実装例（12月10日公開のnote）。何に使って：商談のCRM入力、議事録、フォローメール、一次返信、稟議用1枚サマリー、日次リード集計など事務系8業務をClaude Codeで組み、決まった時刻やメール着信をきっかけに、フォルダ内の台帳から材料を読み、CLAUDE.mdの指示ファイルに従って成果物を決まった場所に置く。どう役立ったか：1件ずつ1回やった場合の合計が4時間5分から12分（短縮率95%）になった内訳を実測で提示。人は最後に材料と成果物を照合するだけ、という分担が全業務共通だった。",
+      "whyItMatters": "参考ポイント：自動化の部品を「きっかけ／台帳／指示ファイル／照合」の4つに固定すると、業務が変わっても同じ型で横展開できる。まず自分の定型作業を1つ、この4部品に分解して書き出すところから真似できる。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/ai_remote_worker/n/n820c6544e44e"
+    },
+    {
+      "id": "multi-agent-planner-coder-merger",
+      "title": "活用事例：Planner→Coder複数→Merger→セキュリティレビューの固定順序で回すマルチエージェント開発",
+      "summary": "誰が：ClaudeとClaude Codeでマルチエージェント開発を日常運用する開発者（12月13日のDEV Community記事）。何に使って：Plannerが大きな仕事を小さなタスクに分け、Coder複数体がtmuxの各ペイン＋git worktree（各自のブランチ）で並行実装、Mergerが統合し、セキュリティレビュー用エージェントが検査してから本人が最終レビューする。どう役立ったか：順序と役割が固定されているため、並行作業でも衝突と見落としを抑えながら進められるという運用報告。始め方は「中規模の機能1つを3タスクに分け、worktree3つで回す」最小構成が提案されている。",
+      "whyItMatters": "参考ポイント：いきなり大規模化せず、1機能・3タスクの最小形で「計画／実装／統合／点検／最終判断は人間」の順序を体験するのが安全。worktreeで作業場所を分けるのが並行の前提条件。",
+      "sourceName": "DEV Community（活用記事）",
+      "sourceUrl": "https://dev.to/alamdarpolara/multi-agent-orchestration-with-claude-and-claude-code-my-planner-coder-merger-and-review-workflow-4b3n"
+    },
+    {
+      "id": "claude-code-tabcrew-chatgpt-browser",
+      "title": "活用事例：Claude CodeがブラウザのChatGPT／Geminiと直接会話するtabcrew—コピペ往復をなくす",
+      "summary": "誰が：Claude Code用スキルtabcrewの作者（12月13日ごろのDEV Community記事）。何に使って：Chrome拡張経由でClaude Codeが専用タブグループ内のChatGPT・DeepSeek・Geminiのチャットに自分で入力し、返信を読んでリポジトリの作業を続ける。APIキーや追加課金は不要で、自分のログイン済みチャットを使う。どう役立ったか：従来の「ブラウザで聞いてコピーし、Claude Codeに貼り、結果をまた戻す」往復が消えた。使い方は3通りで、1つのチャットが主導するsolo、2つが議論して結論を1つにまとめてから実装するdebate、複数が分担調査してClaude Codeが検証・統合するfanout。",
+      "whyItMatters": "参考ポイント：「作る役（Claude Code）」と「相談役（ChatGPT等）」の往復自体を自動化する発想は、複数AIに相談してから作る今の運用と相性がよい。ただし自分のログインを使う仕組みなので、サイト側の変更で壊れる可能性と利用規約面は試す前に確認したい。",
+      "sourceName": "DEV Community（活用記事）",
+      "sourceUrl": "https://dev.to/fatihinci/how-to-make-claude-code-chat-with-chatgpt-in-your-browser-2jhe"
+    },
+    {
+      "id": "adaptive-orchestration-185-sessions",
+      "title": "活用事例：185セッションの実測から「固定パイプラインをやめた」—必要な時だけ助っ人を足す適応型運用",
+      "summary": "誰が：Claude Codeを日常運用する開発者が、2026年9月15日〜11月30日の自分の185セッション全記録を読み直して作った運用ルール集（GitHub公開、12月14日更新）。何に使って：毎回「計画→実装→レビュー→検証」の固定手順を回すのではなく、原則は1セッションで作業し、結果の証明（実行コマンドと出力の引用）を必須にし、助っ人エージェントは割に合う時だけ追加する。どう役立ったか：時間の浪費箇所を実測で特定し、質問は着手前にまとめて聞く・小さな手順ごとに確認する・お金が動く差分だけ新規レビュアーを付ける、といったルールとフックに落とし込んだ。A/B検証のキットと正直な結果も同梱されている。",
+      "whyItMatters": "参考ポイント：マルチエージェント化が常に正解ではなく、「1体＋証明」が基本で、追加は費用対効果で決めるという実測ベースの結論が貴重。自分の作業でも「完了の証明を引用させる」ルール1つから取り入れられる。",
+      "sourceName": "GitHub（実践ルール集）",
+      "sourceUrl": "https://github.com/byigorduvanov/claude-adaptive-orchestration"
+    }
+  ]
+}
