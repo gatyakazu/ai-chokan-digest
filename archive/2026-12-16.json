@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "overall": "12/15は開発エージェント周りの実用化が進み、Copilotのレビュー深さ自動選択やGitHub Noodlesなど「エージェントと一緒に働く基盤」が目立ちました。活用事例では、スキル化・台帳・照合といった再現可能な型が共通しています。",
+  "articles": [
+    {
+      "id": "copilot-code-review-max-adaptive",
+      "title": "【新機能】Copilotコードレビュー、Max／AdaptiveとセキュリティスキャンがGA",
+      "summary": "GitHubが12/15、CopilotコードレビューのMax（複数モデルで独立レビュー）とAdaptive（PRの複雑さ・リスクで深さを自動選択）を一般提供。秘密情報・脆弱な依存関係・ライセンスのスキャンも追加（初期設定はオフ）。Adaptiveの自動レビューは12/31まで30%割引。",
+      "whyItMatters": "試し方：PRのReviewers欄でMaxを選ぶ／自動レビューをAdaptiveに設定。軽い修正と危険な変更でレビュー費用を使い分けられます。",
+      "sourceName": "AI/TLDR（GitHub公式発表の要約）",
+      "sourceUrl": "https://ai-tldr.dev/releases/github-copilot-code-review-max-adaptive-ga/"
+    },
+    {
+      "id": "claude-code-2-1-348",
+      "title": "【新機能】Claude Code 2.1.348、フックが添付ファイルを受け取れるように",
+      "summary": "12/15公開。UserPromptSubmitフックにプロンプト添付の画像・文書（画像はファイルパス付き）が渡るようになり、auto modeやMCP周りの不具合も多数修正。auto memoryではMEMORY.mdが厳密な指示として扱われなくなりました。",
+      "whyItMatters": "試し方：Claude Codeを更新し、厳密に守らせたいルールはCLAUDE.mdへ移す。フックで添付を前処理する自動化が作りやすくなります。",
+      "sourceName": "Claude Updates（公式リリースノート要約）",
+      "sourceUrl": "https://www.claudeupdates.dev/version/2.1.348"
+    },
+    {
+      "id": "gemini-mac-apple-apps",
+      "title": "【新機能】Gemini for Mac、Apple純正アプリ連携と無料のcomputer use",
+      "summary": "12/15のリリースノートで、Mac版GeminiがApple Mail／メモ／リマインダー／カレンダー／メッセージと接続し、チャット横のワークスペースで文書や表を作成可能に。computer useは対象国（4か国）の個人アカウントで無料化。日本での提供範囲は未確認です。",
+      "whyItMatters": "試し方：MacユーザーはGeminiアプリの接続設定を確認。メールからリマインダー化など、アプリ横断の用事を任せる流れが本格化しています。",
+      "sourceName": "AI/TLDR（Gemini公式リリースノート要約）",
+      "sourceUrl": "https://ai-tldr.dev/releases/google-gemini-mac-apple-apps-files/"
+    },
+    {
+      "id": "github-noodles-preview",
+      "title": "【新機能】GitHub Noodles、人とコーディングエージェントの共有ワークスペース",
+      "summary": "GitHubが12/15にテクニカルプレビュー（招待制）を開始。リポジトリの隣に計画・意思決定・プロトタイプ・チェックリストを置き、CopilotやローカルのコーディングエージェントがMCP経由で読んでタスクを引き受けられます。",
+      "whyItMatters": "試し方：ウェイトリストに登録。設計の理由をチャットに埋もれさせず、エージェントが読める場所に残す発想は個人開発でも応用できます。",
+      "sourceName": "AI/TLDR（GitHub公式発表の要約）",
+      "sourceUrl": "https://ai-tldr.dev/releases/github-noodles-technical-preview/"
+    },
+    {
+      "id": "hostinger-agentic-workflows",
+      "title": "【活用事例】Hostinger製品チーム、作る前にアイデアを止めるエージェント等5例",
+      "summary": "誰が：Hostingerの製品チーム18組。何に使って：社内ハッカソンで、1行のアイデアを「作る価値・測り方・失敗要因」で詰めてからチケット化するPMエージェントや、調査役＋反証役でバグ修正PRを作るパイプラインを構築。どう役立ったか：機能アイデアを24分で却下できた例や、DomainsチームのマージPRが週63件→184件に増えた例を紹介。",
+      "whyItMatters": "参考ポイント：実装前に「本当に作るべきか」をエージェントに問い詰めさせる／修正役と反証役を分ける、は個人開発でもそのまま真似できます。",
+      "sourceName": "Hostinger公式ブログ（活用事例）",
+      "sourceUrl": "https://www.hostinger.com/blog/agentic-workflow-ideas-for-devs/"
+    },
+    {
+      "id": "claude-code-competitor-analysis-note",
+      "title": "【活用事例】競合3社のURLだけで比較表と改善アクションまで（Claude Code）",
+      "summary": "誰が：元エンジニアのマーケ社長（note記事）。何に使って：Claude Codeのスキルとして競合分析を定義し、/competitor-analysis にURL3つと目的を渡すだけの形に。どう役立ったか：料金・強み・導線の比較表、ポジショニング、優先順位付きアクションまで出典番号付きで生成され、331行のレポートが残ったと報告。",
+      "whyItMatters": "参考ポイント：繰り返す調査はスキル化して1行コマンドにし、出典URL付きで出させる。アプリの競合調査やストア分析に応用できます。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/tom_ai_/n/n13bf403b4745"
+    },
+    {
+      "id": "claude-code-office-automation-note",
+      "title": "【活用事例】経理・事務8業務をClaude Codeで自動化、4時間5分→12分",
+      "summary": "誰が：AIリモートワーカー代表（note記事、自社実測）。何に使って：CRM入力・議事録・フォローメール・リード集計など8業務を「きっかけ→台帳→指示ファイル→照合」の4部品で自動化。どう役立ったか：各1回あたり合計4時間5分が12分（短縮率95%）になり、人は最後の確認だけになったと報告。",
+      "whyItMatters": "参考ポイント：材料を置く台帳と照合ステップを最初に決める型は、毎朝ダイジェストや収支管理のような定型自動化の設計に直結します。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/ai_remote_worker/n/n820c6544e44e"
+    }
+  ]
+}
