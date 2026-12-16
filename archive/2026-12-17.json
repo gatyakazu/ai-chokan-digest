@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "overall": "12/16は「声でエージェントと働く」が一気に進みました。Googleは見て聞いて同時に話すGemini Live Duplex 1、Claude Codeは作業中の音声会話、ClaudeはOutlook正式提供と、入力・作業場所の壁が下がっています。活用事例では、複数AIの分担と「増やしすぎない」運用が共通テーマです。",
+  "articles": [
+    {
+      "id": "gemini-live-duplex-1",
+      "title": "【新機能】Google、見て聞いて同時に話す「Gemini Live Duplex 1」と「Gemini Live 1」",
+      "summary": "Googleが12/16（米国）に発表。Duplex 1はカメラ／画面を見ながら聞き、相づちや割り込みをしながら同時に話せる初の全二重モデル（主に英語最適化、2,000以上の声）。Live 1は70以上の言語対応の本番向け音声エージェント基盤で、Geminiアプリのモバイル版Gemini Liveにも展開。両方ともGoogle AI StudioとLive Interactions APIで試せます。",
+      "whyItMatters": "試し方：GeminiアプリのGemini Liveで画面を見せながら相談してみる。手が離せない場面の音声指示が、順番待ちの会話から共同作業に近づきます。",
+      "sourceName": "Google公式ブログ",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/?utm_source=ytc&utm_medium=social&utm_campaign=&utm_content="
+    },
+    {
+      "id": "claude-for-outlook-ga",
+      "title": "【新機能】Claude for Outlookが全有料プランで正式提供、Word・PowerPointも強化",
+      "summary": "Anthropicが12/16、Excel・PowerPoint・Wordに続くClaude for Outlookの正式提供を案内。未読メールのキャッチアップや返信下書きができ、「堅すぎる／長すぎる」といった文体フィードバックを保存して次回に生かせ、繰り返し会議にも対応。Wordの修正表示とPowerPointの資料作成も改善されました。送信はせず、下書きは本人が確認します。",
+      "whyItMatters": "試し方：有料プランでOutlook利用者は未読1通だけ下書きを頼み、文体の違いを1つ伝えて保存する。メール処理をエージェントに寄せる入口になります。",
+      "sourceName": "Anthropic（Claude公式）",
+      "sourceUrl": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+    },
+    {
+      "id": "claude-code-talk-to-claude",
+      "title": "【新機能】Claude Code、作業しながら声で会話できる「Talk to Claude」（ベータ）",
+      "summary": "12/15にベータ開始。Web版／デスクトップ版のセッションで「Talk to Claude」を選ぶと、Claude Codeが会話を続けながら依頼を実行して報告します。クラウド／ローカル両セッション対応、Pro・Max・Ultra・Team対象。権限確認や計画承認は画面で行う必要があります。",
+      "whyItMatters": "試し方：デスクトップ版Claude Codeで小さな修正を声で頼み、承認だけ画面で押す。タイプせずに方針を詰めながら進める開発スタイルが試せます。",
+      "sourceName": "asa6ai（Claude更新履歴の要約）",
+      "sourceUrl": "https://asa6ai.com/posts/2026-12-17-ai-news/"
+    },
+    {
+      "id": "anthropic-43000-agents",
+      "title": "【活用事例】Anthropic社内、従業員5,300人に対して同時稼働エージェント約43,000",
+      "summary": "誰が：Anthropic社内（12/15公開レポート）。何に使って：Claudeのエージェントチームに開発などを分担させ、メインコードベースへの変更の9割超をエージェントが作成。どう役立ったか／注意点：一部チームでは許可申請を1日61,435回出すなど自前の官僚制を作って空回りし、チームを倍にしても速度は1.3〜1.9倍程度と収穫逓減も報告されました。",
+      "whyItMatters": "参考ポイント：エージェントは増やすほど良いわけではなく、役割・権限・止め方を決め、互いにチェックさせる設計が要ります。複数AI運用の上限感として貴重です。",
+      "sourceName": "TechCrunch（Anthropicレポート報道）",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "id": "claude-code-commander-mom-note",
+      "title": "【活用事例】コードが書けない2児ママ、Claude Codeを司令塔に台湾旅行を決済手前まで",
+      "summary": "誰が：育休中の2児ママ（note記事、12/11公開）。何に使って：Claude Codeを土台に、Geminiで下調べ、Museで予約サイト入力、Notionに自分のデータを集約する分担。どう役立ったか：家族の台湾旅行の航空券・ホテル予約を決済手前まで進め、カード番号入力と最終決済・送信・削除の確認は必ず自分で行うルールで運用しています。",
+      "whyItMatters": "参考ポイント：1つのAIに偏らせず得意分野で分担し、決済・送信は人が握る線引きは、旅行や買い物のエージェント活用にそのまま使えます。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/rimi_sakurai/n/nd2d5ae6d3bdc"
+    },
+    {
+      "id": "chatgpt-claude-auto-collaboration-note",
+      "title": "【活用事例】ChatGPTとClaudeのコピペをなくす、追加費用0円のAI同士の自動協働",
+      "summary": "誰が：個人開発者Nexlito（note記事、12/9公開）。何に使って：Codexが設計・実装し、MCP経由でClaudeにレビュー相談、回答を評価して採否と理由を記録しテストまで回す仕組みをPython＋SQLiteで構築。どう役立ったか：足し算プログラムを題材に、相談1往復で設計→レビュー→実装→正常／異常テスト→終了までコピペ0回で完走。費用は既存の月額契約のみと報告。",
+      "whyItMatters": "参考ポイント：相談役を別AIにし、採否理由を記録して必ず止まる形は、Claude検算役のような共有フォルダ方式を自動化する次の段階として参考になります。",
+      "sourceName": "note（活用記事）",
+      "sourceUrl": "https://note.com/nexlito/n/n474d6f281726"
+    },
+    {
+      "id": "claude-katsuyo-16-cases",
+      "title": "【活用事例】Claude活用16選、商談準備60分→3分など「前→後」の数字で比較",
+      "summary": "誰が：支援会社ソウゾウの社内実測・支援先・Anthropic公式顧客事例をまとめた記事（12月時点）。何に使って：商談準備、営業リスト50社、契約後事務、記事公開、楽天の新機能投入（24日→5日）など繰り返し業務にClaude／Claude Codeを適用。どう役立ったか：商談準備60分→3分、リスト作成3時間→15分、契約後事務3時間→30分以内など、定型手順の業務で効果が大きいと整理されています。",
+      "whyItMatters": "参考ポイント：まず毎回同じ手順の業務を1つ選び、前の時間を測ってから任せる。効果測定の型として、自分の自動化候補選びに使えます。",
+      "sourceName": "ソウゾウ公式メディア（活用事例まとめ）",
+      "sourceUrl": "https://media.souzoh-official.com/claude-katsuyo-jirei/"
+    }
+  ]
+}
