@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "overall": "12/17はClaudeの音声入力・ライブ翻訳、CopilotのXcode正式対応とGPT-6.2展開など「いつものアプリの中でエージェントを使う」流れが進みました。活用事例では、ロードマップ＋CI、役割分担、送信・公開・支払い・決定は人に残す線引きが共通しています。",
+  "articles": [
+    {
+      "id": "claude-quick-write-live-translation",
+      "title": "【新機能】Claude、どのアプリでも音声入力できる「Quick Write」とライブ翻訳を開始",
+      "summary": "Anthropicが12/17、デスクトップ版Claudeでショートカットを押しながら話すだけでメールや文書へ入力・下書き・推敲できるQuick Write（ベータ、Free/Pro/Max/Ultra）を開始。音声入力は23→60言語、ボイスモードは15→50言語に拡大し、スマホを2人で共有して音声翻訳するLive Translation（Pro/Max/Ultra、ベータ）も追加されました。",
+      "whyItMatters": "試し方：Claudeデスクトップアプリを更新し設定でQuick Writeを有効化。ターミナルやパスワード欄では使えず、重要事項の翻訳は確認が必要です。",
+      "sourceName": "Reuters / TechCrunch",
+      "sourceUrl": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/"
+    },
+    {
+      "id": "github-copilot-xcode-ga",
+      "title": "【新機能】GitHub Copilot、Xcode組み込みアシスタントで正式提供",
+      "summary": "GitHubは12/16、Xcode 27.3の組み込みコーディングアシスタントでCopilotが正式提供（GA）になったと発表。ベータ版Xcodeは不要で、全Copilotプランに対応し、既存のCopilot for Xcode拡張も別選択肢として残ります。",
+      "whyItMatters": "試し方：Xcode 27.3へ更新し Xcode > Settings > Intelligence でCopilotを設定。iOS/Mac開発でも別アプリなしでエージェント型コーディングを使えます。",
+      "sourceName": "GitHub Changelog（公式）",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "id": "microsoft-copilot-gpt62-sol-astra",
+      "title": "【新機能】Microsoft CopilotにGPT-6.2 Sol／Astraが展開",
+      "summary": "Microsoftは12/17、GPT-6.2 SolをCopilot Chat・Cowork・Copilot StudioおよびWord/Excel/PowerPointへ、GPT-6.2 AstraをCowork・Copilot Studio（FrontierではChatやOffice各アプリ）へ展開中と報じられました。モデルセレクターから用途に応じて選べます。",
+      "whyItMatters": "日常作業はSol、重い推論・長時間タスクはAstra、と使い分けるのが目安。利用可否はライセンスと管理者設定（OpenAIサブプロセッサ等）に依存します。",
+      "sourceName": "Gadgets 360 Turbo",
+      "sourceUrl": "https://turbo.gadgets360.com/en/ai/openai-gpt-6-2-sol-astra-microsoft-copilot-rollout-12374610?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo"
+    },
+    {
+      "id": "agents-roadmap-ci-specian",
+      "title": "【活用事例】個人開発者、1文の指示＋ロードマップ＋CIで製品2本をリリース候補まで",
+      "summary": "誰が：個人開発者Luis Specian氏。何に：Claude Code＋オープンソースのGSDで、設計文書とロードマップを先に作り『ロードマップ全体を実装・テストするまでループして。判断が要れば質問して』と1文で指示。サブエージェントを並列実行（2製品で476体／301体）。どう役立ったか：約10日／7日の集中作業、手作業は3週間で約12時間／約4時間で、どちらもリリース候補まで到達したと報告。",
+      "whyItMatters": "参考ポイント：プロンプトの上手さより、先に要件・フェーズ・検証（CI）をファイル化すること。kazuのアプリ開発でも『設計→計画→並列実行→CIで判定』の型がそのまま使えます。",
+      "sourceName": "Luis Specian（ブログ・活用記事）",
+      "sourceUrl": "https://specian.de/blog/building-software-with-agents/"
+    },
+    {
+      "id": "growthpilot-seven-automations",
+      "title": "【活用事例】支援会社、7業務をAI自動化し『送る・公開・払う・決める』は人に残す",
+      "summary": "誰が：株式会社グロースパイロット。何に：記事制作、調査、YouTube制作、毎週のAI検索計測、商談診断シート、Slack返信案、契約書作成の7業務を、役割分担したAIで自動化。どう役立ったか：毎週計測は10週で予定1,020回中869回を記録し、週約1時間15分相当の手作業をAIが担当。7件すべてで送信・公開・支払い・決定は人が担います。",
+      "whyItMatters": "参考ポイント：手順が決まって繰り返す仕事から任せ、不可逆な4動作は人に残す線引き。日常自動化の候補選定にそのまま使える基準です。",
+      "sourceName": "株式会社グロースパイロット（自社事例）",
+      "sourceUrl": "https://growthpilot.jp/blog/981"
+    },
+    {
+      "id": "setodeza-ai-employees-rakuten-dena",
+      "title": "【活用事例】2人会社がClaude Codeの『AI社員』で月約170時間削減、楽天・DeNAも本番利用",
+      "summary": "誰が：SETODEZA合同会社（2名）と国内大手。何に：同社はClaude Codeで動く業務別『AI社員』をSlack／管理画面から呼び、開発・記事作成（調べる→書く→レビュー）・スプレッドシート更新を担当。楽天はClaude Codeをテスト・バグ修正・レビューに、DeNAはDevinをPerl→Go移行に並行利用。どう役立ったか：同社は担当者感覚で月約170時間削減（実測ではないと明記）。",
+      "whyItMatters": "参考ポイント：業務ごとに名前と入口（Slack等）を付けると頼みやすくなる。効果は感覚値と実測を分けて書く姿勢も、自分の自動化の振り返りに有効です。",
+      "sourceName": "せとうちAI（事例まとめ）",
+      "sourceUrl": "https://ai-setouchi.com/articles/ai-agent-case-studies"
+    },
+    {
+      "id": "nontechnical-pm-cursor-claude-workflow",
+      "title": "【活用事例】非エンジニアPM、再利用コマンドと複数モデル相互レビューで収益アプリを運用",
+      "summary": "誰が：コーディング経験のなかったPM、Zevi Arnovitz氏。何に：ChatGPTプロジェクト→Bolt/Lovable→Cursor＋Claude Codeへ段階的に移り、issue作成・探索・計画・実行・レビュー・相互レビュー・ドキュメント更新を保存済みスラッシュコマンド化。どう役立ったか：AIだけで構築した収益のあるアプリを運用し、Claude／Codex／Composerに同じブランチを競わせて指摘を鵜呑みにせず反論・修正させる運用を紹介。",
+      "whyItMatters": "参考ポイント：繰り返す頼み方はコマンド化し、失敗したらプロンプト／ドキュメント側を直す。複数AIに検算させるkazuの運用と相性が良い型です。",
+      "sourceName": "YoutuBlog（活用記事）",
+      "sourceUrl": "https://youtublog.net/en/v/1em64iUFt3U"
+    }
+  ]
+}
