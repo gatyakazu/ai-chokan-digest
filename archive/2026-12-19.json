@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "overall": "12/18はChatGPT音声がカメラ・画面を見られるようになり、ChatGPT内PayPayクーポンなど「会話の中で用事が済む」連携が進みました。活用事例では、記憶を持つ親分＋専門子分、ガードレール、ADR整備と、エージェント周りの設計が成果を決める話が揃っています。",
+  "articles": [
+    {
+      "id": "chatgpt-gpt-live-12-video",
+      "title": "【新機能】ChatGPT音声「GPT-Live-1.2」、カメラ映像とスマホ画面を見ながら会話可能に",
+      "summary": "OpenAIが12/18、聞く・話す・見るを同時に行う全二重音声モデルGPT-Live-1.2を発表。Plus/Pro/Business/EnterpriseのiOS・Androidで、音声会話中にカメラ映像やスマホ画面を共有して相談でき、新しい声15種も追加。Free/Goは音声のみの軽量版Quipが既定になります。",
+      "whyItMatters": "試し方：ChatGPTアプリで音声会話を始め、右上のビデオアイコンでカメラ、＋メニューから画面共有。速い動きや小さい文字は見落とし・誤読があり得るため、重要な確認は自分でも行う前提です。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "id": "paypay-chatgpt-coupon-plugin",
+      "title": "【新機能】ChatGPTの会話でPayPayクーポンを提案・ワンタップ獲得",
+      "summary": "PayPayが12/17、ChatGPT向けプラグインを開始。「渋谷でランチ」のような相談に合わせてクーポンが使える店を提案し、場所・距離・利用日時で比較も可能。PayPayアカウント連携と情報提供への同意をすれば、ChatGPT上でワンタップ獲得でき、対象店舗でのPayPay決済時に条件を満たせば自動適用されます。",
+      "whyItMatters": "試し方：ChatGPTのプラグインから「PayPay」を追加し、＋ボタンで呼び出して店選びを相談。決済自体はChatGPTでは完結せず、連携時に渡す情報の同意内容を確認してから使うのが安全です。",
+      "sourceName": "ITmedia AI＋",
+      "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+    },
+    {
+      "id": "github-copilot-cloud-dotfiles",
+      "title": "【新機能】GitHub Copilot、個人スキル・カスタムエージェントをクラウドセッションへ同期",
+      "summary": "GitHubが12/17、Copilotクラウドセッションがdotfilesリポジトリ内の.copilotフォルダ（個人スキル、カスタムエージェント、カスタム指示）を読み込めるようにしたと発表。github.comやGitHub Mobileから始めたセッションでも、自分の設定がそのまま使えます。Enterprise Serverは3.25で対応予定。",
+      "whyItMatters": "試し方：dotfilesリポジトリ直下に.copilot/を置き、Copilotクラウド設定でリポジトリを選んで同期を有効化。秘密情報やトークンは入れず、公開リポジトリなら指示内容も公開される点に注意。",
+      "sourceName": "SmarterThanUs（GitHub発表の解説）",
+      "sourceUrl": "https://smarterthanus.ai/copilot-cloud-agent-dotfiles-setup/"
+    },
+    {
+      "id": "claude-code-v21352-stack-review",
+      "title": "【新機能】Claude Code v2.1.352、積み上げブランチ一括レビューとMCP権限の細分化",
+      "summary": "12/18公開のClaude Code v2.1.352で、/code-review --stackが追加され、対象ブランチとその土台ブランチ群を1回でレビューして指摘をブランチ別に表示（--commentで各PRへ投稿）できるように。MCPツールのdeny/askルールも、ツール全体ではなく repo:acme* のようなパラメータ単位で指定可能になりました。",
+      "whyItMatters": "試し方：Claude Codeを更新し、積み上げPRの最上位ブランチで /code-review --stack。権限は「全部禁止か全部許可か」から、対象リポジトリだけ確認を挟む運用に細分化できます。",
+      "sourceName": "クラスメソッド DevelopersIO",
+      "sourceUrl": "https://dev.classmethod.jp/articles/20261218-cc-updates-v2-1-352/"
+    },
+    {
+      "id": "muse-oyabun-multi-agent-home-server",
+      "title": "【活用事例】個人開発者、Museを「親分」にClaude Code・Gemini等を子分化して自宅サーバ運用",
+      "summary": "誰が：自宅サーバと小規模コミュニティサイトを運用する個人。何に：記憶と窓口を担うMuseを親分に据え、SSH経由でClaude Code（提案・レビュー）、Gemini（別視点）、Grok（辛口レビュー）、Copilot（レビュー）を子分として呼び出す構成。どう役立ったか：スマホから短い一言の指示だけで、セキュリティ修正・テスト・CI追加・本番デプロイまで通勤中に完了する日もあったとのこと。",
+      "whyItMatters": "参考ポイント：記憶と文脈は親分だけに持たせ、子分には単発の仕事をさせる役割分担が自然に成立。kazuの「得意なAIに確認してから作業」方針とほぼ同じ形で、並行課題を振り分ける場面で真価が出るという見立てです。",
+      "sourceName": "ハリィの自宅ラボ記（個人ブログ）",
+      "sourceUrl": "https://blog.uwan.net/tech/muse-oyabun/"
+    },
+    {
+      "id": "datakitchen-claude-code-guardrails",
+      "title": "【活用事例】DataKitchen、Claude Codeで出荷量2〜3倍。決め手はテストと人のゲート",
+      "summary": "誰が：DataOps製品を作るDataKitchenの開発チーム（人数は期間中不変）。何に：2026年2月からClaude Codeを開発全般に導入し、2年分のGitLab履歴で効果を測定。どう役立ったか：マージ済みMRは週6.4→15.6件（2.4倍）、テストコードは変更行の5%→38%に拡大し、ドキュメントや技術的負債など後回しだった仕事も並行できるようになった一方、レビューとCIが新たなボトルネックになりました。",
+      "whyItMatters": "参考ポイント：計画先行、push前に人が差分確認と手動テスト、Claudeレビューを人が再レビュー、という人のゲートと、CLAUDE.mdへの失敗のルール化が速度を安全にしている点。品質の前後比較は弱い信号しかないと正直に書かれているのも参考になります。",
+      "sourceName": "DataKitchen（公式ブログ）",
+      "sourceUrl": "https://datakitchen.io/blog/coding-agents-need-guardrails/"
+    },
+    {
+      "id": "netflix-coding-agent-adr-context",
+      "title": "【活用事例】Netflix、ADR45件とAGENTS.md整備でコーディングエージェントを戦力化",
+      "summary": "誰が：NetflixのCommerceチーム（登録・課金基盤）。何に：Claude Codeを標準としつつ、Cursor・Codexも同じ文脈を読めるよう、設計判断記録（ADR）45件と300超の文書を整備し、AGENTS.mdを索引として機能させ、PRの事前レビューエージェントも運用。どう役立ったか：3四半期で社内フレームワークの開発者NPSが-3→+25、PRは前年比32%増、対象の中核サービスでSev1障害なし（いずれもNetflix側の公表値）。",
+      "whyItMatters": "参考ポイント：エージェントはコードベースの「正しいやり方」が1つに定まっていると強く、5通りあると漂う。レビュー指摘は証拠付きのブロッカーだけに絞り、自動マージはせず最終判断はエンジニアに残す設計です。",
+      "sourceName": "Enterprise AI Case Studies（InfoQ講演の要約）",
+      "sourceUrl": "https://case-studies.ai/case-studies/engineering-and-research/ER-183-ai-coding-agents-sdlc-netflix/"
+    }
+  ]
+}
