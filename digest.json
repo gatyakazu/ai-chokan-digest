@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-19",
-  "overall": "12/18はChatGPT音声がカメラ・画面を見られるようになり、ChatGPT内PayPayクーポンなど「会話の中で用事が済む」連携が進みました。活用事例では、記憶を持つ親分＋専門子分、ガードレール、ADR整備と、エージェント周りの設計が成果を決める話が揃っています。",
+  "date": "2026-12-20",
+  "overall": "12/19はGemini HeliumやClaude CodeのMCPスキル正式化など、エージェントを安く・長く・安全に回す土台の更新が中心でした。活用事例では「書くAIと止める仕組みを分ける」「役割分担とファイル引き継ぎ」が共通の工夫です。",
   "articles": [
     {
-      "id": "chatgpt-gpt-live-12-video",
-      "title": "【新機能】ChatGPT音声「GPT-Live-1.2」、カメラ映像とスマホ画面を見ながら会話可能に",
-      "summary": "OpenAIが12/18、聞く・話す・見るを同時に行う全二重音声モデルGPT-Live-1.2を発表。Plus/Pro/Business/EnterpriseのiOS・Androidで、音声会話中にカメラ映像やスマホ画面を共有して相談でき、新しい声15種も追加。Free/Goは音声のみの軽量版Quipが既定になります。",
-      "whyItMatters": "試し方：ChatGPTアプリで音声会話を始め、右上のビデオアイコンでカメラ、＋メニューから画面共有。速い動きや小さい文字は見落とし・誤読があり得るため、重要な確認は自分でも行う前提です。",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "id": "gemini-helium-ga",
+      "title": "【新機能】Google「Gemini Helium」正式提供、高速・低コストでサブエージェント向き",
+      "summary": "Googleが12/18、Gemini Hydrogen後継の高速モデル「Gemini Helium」をGeminiアプリ・検索・AI Studio・APIで提供開始したと報じられました。出力トークン40%超削減、ライブコーディング費用最大30%減、100万トークンコンテキストとされています。",
+      "whyItMatters": "試し方：細かい手順を大量に回すサブエージェントや日常タスクはHelium、難しい判断は上位モデル、と使い分けると費用を抑えられます。",
+      "sourceName": "Syntorak（12/19まとめ）",
+      "sourceUrl": "https://www.syntorak.com/ai-news/2026-12-19"
     },
     {
-      "id": "paypay-chatgpt-coupon-plugin",
-      "title": "【新機能】ChatGPTの会話でPayPayクーポンを提案・ワンタップ獲得",
-      "summary": "PayPayが12/17、ChatGPT向けプラグインを開始。「渋谷でランチ」のような相談に合わせてクーポンが使える店を提案し、場所・距離・利用日時で比較も可能。PayPayアカウント連携と情報提供への同意をすれば、ChatGPT上でワンタップ獲得でき、対象店舗でのPayPay決済時に条件を満たせば自動適用されます。",
-      "whyItMatters": "試し方：ChatGPTのプラグインから「PayPay」を追加し、＋ボタンで呼び出して店選びを相談。決済自体はChatGPTでは完結せず、連携時に渡す情報の同意内容を確認してから使うのが安全です。",
-      "sourceName": "ITmedia AI＋",
-      "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+      "id": "claude-code-mcp-skills-ga",
+      "title": "【新機能】Claude Code v2.1.353、MCPサーバー由来スキルが正式版に",
+      "summary": "Claude Code v2.1.353でMCPサーバーから提供されるスキルが一般提供になりました。あわせてJSON出力へのearlier_results追加、ctrl+x dでブロックされたコマンド／サイトを拒否して進む操作などが入っています。",
+      "whyItMatters": "試し方：よく使うMCP連携をスキル化しておくと、毎回手順を説明せずに定型作業を呼び出せます。まず1つの定型作業から。",
+      "sourceName": "OpenClaw Database Changelog 2026-12-19",
+      "sourceUrl": "https://openclawdatabase.com/changelog/2026-12-19/"
     },
     {
-      "id": "github-copilot-cloud-dotfiles",
-      "title": "【新機能】GitHub Copilot、個人スキル・カスタムエージェントをクラウドセッションへ同期",
-      "summary": "GitHubが12/17、Copilotクラウドセッションがdotfilesリポジトリ内の.copilotフォルダ（個人スキル、カスタムエージェント、カスタム指示）を読み込めるようにしたと発表。github.comやGitHub Mobileから始めたセッションでも、自分の設定がそのまま使えます。Enterprise Serverは3.25で対応予定。",
-      "whyItMatters": "試し方：dotfilesリポジトリ直下に.copilot/を置き、Copilotクラウド設定でリポジトリを選んで同期を有効化。秘密情報やトークンは入れず、公開リポジトリなら指示内容も公開される点に注意。",
-      "sourceName": "SmarterThanUs（GitHub発表の解説）",
-      "sourceUrl": "https://smarterthanus.ai/copilot-cloud-agent-dotfiles-setup/"
+      "id": "chatgpt-skydive-windows",
+      "title": "【新機能】ChatGPTのPC操作「Skydive」がWindowsにも対応",
+      "summary": "OpenAIのリアルタイムPC操作ツールSkydiveがmacOSに加えWindowsにも対応したと報じられました。Plus利用者は1/2まで無料で試せるとの情報もあります（条件は要確認）。",
+      "whyItMatters": "試し方：Windows派のkazuでも試せる可能性があります。まずはファイル整理など、戻せる小さな操作から任せるのが安全です。",
+      "sourceName": "AI Morning Brief 2026-12-19",
+      "sourceUrl": "https://www.aimorningbrief.dev/brief/2026-12-19"
     },
     {
-      "id": "claude-code-v21352-stack-review",
-      "title": "【新機能】Claude Code v2.1.352、積み上げブランチ一括レビューとMCP権限の細分化",
-      "summary": "12/18公開のClaude Code v2.1.352で、/code-review --stackが追加され、対象ブランチとその土台ブランチ群を1回でレビューして指摘をブランチ別に表示（--commentで各PRへ投稿）できるように。MCPツールのdeny/askルールも、ツール全体ではなく repo:acme* のようなパラメータ単位で指定可能になりました。",
-      "whyItMatters": "試し方：Claude Codeを更新し、積み上げPRの最上位ブランチで /code-review --stack。権限は「全部禁止か全部許可か」から、対象リポジトリだけ確認を挟む運用に細分化できます。",
-      "sourceName": "クラスメソッド DevelopersIO",
-      "sourceUrl": "https://dev.classmethod.jp/articles/20261218-cc-updates-v2-1-352/"
+      "id": "google-ai-studio-managed-agents",
+      "title": "【新機能】Google AI Studio「Managed Agents」、1回の呼び出しでLinuxサンドボックス付きエージェント",
+      "summary": "Google AI StudioにManaged Agentsが入り、1回の呼び出しでLinuxサンドボックス付きエージェントを用意でき、スケジュールやトリガーも設定できると報じられました。",
+      "whyItMatters": "試し方：定期実行させたい調べものを、自分のPCを常時起動せずに回す候補になります。まずは読み取り専用のタスクから。",
+      "sourceName": "AI Morning Brief 2026-12-19",
+      "sourceUrl": "https://www.aimorningbrief.dev/brief/2026-12-19"
     },
     {
-      "id": "muse-oyabun-multi-agent-home-server",
-      "title": "【活用事例】個人開発者、Museを「親分」にClaude Code・Gemini等を子分化して自宅サーバ運用",
-      "summary": "誰が：自宅サーバと小規模コミュニティサイトを運用する個人。何に：記憶と窓口を担うMuseを親分に据え、SSH経由でClaude Code（提案・レビュー）、Gemini（別視点）、Grok（辛口レビュー）、Copilot（レビュー）を子分として呼び出す構成。どう役立ったか：スマホから短い一言の指示だけで、セキュリティ修正・テスト・CI追加・本番デプロイまで通勤中に完了する日もあったとのこと。",
-      "whyItMatters": "参考ポイント：記憶と文脈は親分だけに持たせ、子分には単発の仕事をさせる役割分担が自然に成立。kazuの「得意なAIに確認してから作業」方針とほぼ同じ形で、並行課題を振り分ける場面で真価が出るという見立てです。",
-      "sourceName": "ハリィの自宅ラボ記（個人ブログ）",
-      "sourceUrl": "https://blog.uwan.net/tech/muse-oyabun/"
+      "id": "claude-code-note-pipeline-gatekeeper",
+      "title": "【活用事例】一人社長がClaude Codeでnote週2本、公開判定はPythonの門番に任せる",
+      "summary": "誰が：ソフトは素人の一人社長「にち社長」。何に使って：Claude Codeの予定タスクで下書き→別会話で読み直し→公開の4段パイプラインを1か月運用。どう役立ったか：実行80回、公開10回中9回成功。金額・人名の混入などをAIでないPythonチェックが止めた実例も公開されています。",
+      "whyItMatters": "参考ポイント：書くAIと止める仕組みを分けること。段の間は状態とファイルだけでつなぐと、会話をまたいでも抜けにくくなります。",
+      "sourceName": "Zenn（にち社長）",
+      "sourceUrl": "https://zenn.dev/nichishacho/articles/claude-code-note-weekly-pipeline"
     },
     {
-      "id": "datakitchen-claude-code-guardrails",
-      "title": "【活用事例】DataKitchen、Claude Codeで出荷量2〜3倍。決め手はテストと人のゲート",
-      "summary": "誰が：DataOps製品を作るDataKitchenの開発チーム（人数は期間中不変）。何に：2026年2月からClaude Codeを開発全般に導入し、2年分のGitLab履歴で効果を測定。どう役立ったか：マージ済みMRは週6.4→15.6件（2.4倍）、テストコードは変更行の5%→38%に拡大し、ドキュメントや技術的負債など後回しだった仕事も並行できるようになった一方、レビューとCIが新たなボトルネックになりました。",
-      "whyItMatters": "参考ポイント：計画先行、push前に人が差分確認と手動テスト、Claudeレビューを人が再レビュー、という人のゲートと、CLAUDE.mdへの失敗のルール化が速度を安全にしている点。品質の前後比較は弱い信号しかないと正直に書かれているのも参考になります。",
-      "sourceName": "DataKitchen（公式ブログ）",
-      "sourceUrl": "https://datakitchen.io/blog/coding-agents-need-guardrails/"
+      "id": "claude-code-marketing-team-5",
+      "title": "【活用事例】Claude Codeの中に5人のAIマーケティングチーム、1行で市場調査から投稿案まで",
+      "summary": "誰が：元エンジニアのマーケ社長トム氏。何に使って：Claude Codeのサブエージェントで市場調査・競合分析・戦略・コンテンツ・責任者の5役を作り、スキルで1行呼び出し。どう役立ったか：調査と競合分析を並行実行し、成果物6ファイルと30日計画・KPIまで出力。会社情報は1ファイルに集約して全員が読む設計です。",
+      "whyItMatters": "参考ポイント：担当同士はファイルでバトンを渡し、共通情報は1ファイルに。調査系は並行、判断系は後段、と順序を決めるのがコツです。",
+      "sourceName": "note（トム）",
+      "sourceUrl": "https://note.com/tom_ai_/n/n742723456fda"
     },
     {
-      "id": "netflix-coding-agent-adr-context",
-      "title": "【活用事例】Netflix、ADR45件とAGENTS.md整備でコーディングエージェントを戦力化",
-      "summary": "誰が：NetflixのCommerceチーム（登録・課金基盤）。何に：Claude Codeを標準としつつ、Cursor・Codexも同じ文脈を読めるよう、設計判断記録（ADR）45件と300超の文書を整備し、AGENTS.mdを索引として機能させ、PRの事前レビューエージェントも運用。どう役立ったか：3四半期で社内フレームワークの開発者NPSが-3→+25、PRは前年比32%増、対象の中核サービスでSev1障害なし（いずれもNetflix側の公表値）。",
-      "whyItMatters": "参考ポイント：エージェントはコードベースの「正しいやり方」が1つに定まっていると強く、5通りあると漂う。レビュー指摘は証拠付きのブロッカーだけに絞り、自動マージはせず最終判断はエンジニアに残す設計です。",
-      "sourceName": "Enterprise AI Case Studies（InfoQ講演の要約）",
-      "sourceUrl": "https://case-studies.ai/case-studies/engineering-and-research/ER-183-ai-coding-agents-sdlc-netflix/"
+      "id": "claude-code-software-factory",
+      "title": "【活用事例】CTOがClaude Code並行セッションで「ソフトウェア工場」を回す実録",
+      "summary": "誰が：Digital Kitchen共同創業者/CTOのChristian Vismara氏。何に使って：複数Claude Codeセッションをgit worktreeごとに分け、同じルールファイルで並行開発。どう役立ったか：直近30日で約830セッション・3600サブエージェント実行。大きな変更は文脈を知らない別レビュアーが確認し、マージは本人が承認します。",
+      "whyItMatters": "参考ポイント：並行させるなら作業場所（worktree）を分け、レビューは作った本人と別セッションに。/goalの停止条件はごまかせない形で書くのが要点です。",
+      "sourceName": "Christian Vismara（個人ブログ）",
+      "sourceUrl": "https://christianvismara.com/software-factory-claude-code"
     }
   ]
 }
