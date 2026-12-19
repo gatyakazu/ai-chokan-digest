@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "overall": "12/19はGemini HeliumやClaude CodeのMCPスキル正式化など、エージェントを安く・長く・安全に回す土台の更新が中心でした。活用事例では「書くAIと止める仕組みを分ける」「役割分担とファイル引き継ぎ」が共通の工夫です。",
+  "articles": [
+    {
+      "id": "gemini-helium-ga",
+      "title": "【新機能】Google「Gemini Helium」正式提供、高速・低コストでサブエージェント向き",
+      "summary": "Googleが12/18、Gemini Hydrogen後継の高速モデル「Gemini Helium」をGeminiアプリ・検索・AI Studio・APIで提供開始したと報じられました。出力トークン40%超削減、ライブコーディング費用最大30%減、100万トークンコンテキストとされています。",
+      "whyItMatters": "試し方：細かい手順を大量に回すサブエージェントや日常タスクはHelium、難しい判断は上位モデル、と使い分けると費用を抑えられます。",
+      "sourceName": "Syntorak（12/19まとめ）",
+      "sourceUrl": "https://www.syntorak.com/ai-news/2026-12-19"
+    },
+    {
+      "id": "claude-code-mcp-skills-ga",
+      "title": "【新機能】Claude Code v2.1.353、MCPサーバー由来スキルが正式版に",
+      "summary": "Claude Code v2.1.353でMCPサーバーから提供されるスキルが一般提供になりました。あわせてJSON出力へのearlier_results追加、ctrl+x dでブロックされたコマンド／サイトを拒否して進む操作などが入っています。",
+      "whyItMatters": "試し方：よく使うMCP連携をスキル化しておくと、毎回手順を説明せずに定型作業を呼び出せます。まず1つの定型作業から。",
+      "sourceName": "OpenClaw Database Changelog 2026-12-19",
+      "sourceUrl": "https://openclawdatabase.com/changelog/2026-12-19/"
+    },
+    {
+      "id": "chatgpt-skydive-windows",
+      "title": "【新機能】ChatGPTのPC操作「Skydive」がWindowsにも対応",
+      "summary": "OpenAIのリアルタイムPC操作ツールSkydiveがmacOSに加えWindowsにも対応したと報じられました。Plus利用者は1/2まで無料で試せるとの情報もあります（条件は要確認）。",
+      "whyItMatters": "試し方：Windows派のkazuでも試せる可能性があります。まずはファイル整理など、戻せる小さな操作から任せるのが安全です。",
+      "sourceName": "AI Morning Brief 2026-12-19",
+      "sourceUrl": "https://www.aimorningbrief.dev/brief/2026-12-19"
+    },
+    {
+      "id": "google-ai-studio-managed-agents",
+      "title": "【新機能】Google AI Studio「Managed Agents」、1回の呼び出しでLinuxサンドボックス付きエージェント",
+      "summary": "Google AI StudioにManaged Agentsが入り、1回の呼び出しでLinuxサンドボックス付きエージェントを用意でき、スケジュールやトリガーも設定できると報じられました。",
+      "whyItMatters": "試し方：定期実行させたい調べものを、自分のPCを常時起動せずに回す候補になります。まずは読み取り専用のタスクから。",
+      "sourceName": "AI Morning Brief 2026-12-19",
+      "sourceUrl": "https://www.aimorningbrief.dev/brief/2026-12-19"
+    },
+    {
+      "id": "claude-code-note-pipeline-gatekeeper",
+      "title": "【活用事例】一人社長がClaude Codeでnote週2本、公開判定はPythonの門番に任せる",
+      "summary": "誰が：ソフトは素人の一人社長「にち社長」。何に使って：Claude Codeの予定タスクで下書き→別会話で読み直し→公開の4段パイプラインを1か月運用。どう役立ったか：実行80回、公開10回中9回成功。金額・人名の混入などをAIでないPythonチェックが止めた実例も公開されています。",
+      "whyItMatters": "参考ポイント：書くAIと止める仕組みを分けること。段の間は状態とファイルだけでつなぐと、会話をまたいでも抜けにくくなります。",
+      "sourceName": "Zenn（にち社長）",
+      "sourceUrl": "https://zenn.dev/nichishacho/articles/claude-code-note-weekly-pipeline"
+    },
+    {
+      "id": "claude-code-marketing-team-5",
+      "title": "【活用事例】Claude Codeの中に5人のAIマーケティングチーム、1行で市場調査から投稿案まで",
+      "summary": "誰が：元エンジニアのマーケ社長トム氏。何に使って：Claude Codeのサブエージェントで市場調査・競合分析・戦略・コンテンツ・責任者の5役を作り、スキルで1行呼び出し。どう役立ったか：調査と競合分析を並行実行し、成果物6ファイルと30日計画・KPIまで出力。会社情報は1ファイルに集約して全員が読む設計です。",
+      "whyItMatters": "参考ポイント：担当同士はファイルでバトンを渡し、共通情報は1ファイルに。調査系は並行、判断系は後段、と順序を決めるのがコツです。",
+      "sourceName": "note（トム）",
+      "sourceUrl": "https://note.com/tom_ai_/n/n742723456fda"
+    },
+    {
+      "id": "claude-code-software-factory",
+      "title": "【活用事例】CTOがClaude Code並行セッションで「ソフトウェア工場」を回す実録",
+      "summary": "誰が：Digital Kitchen共同創業者/CTOのChristian Vismara氏。何に使って：複数Claude Codeセッションをgit worktreeごとに分け、同じルールファイルで並行開発。どう役立ったか：直近30日で約830セッション・3600サブエージェント実行。大きな変更は文脈を知らない別レビュアーが確認し、マージは本人が承認します。",
+      "whyItMatters": "参考ポイント：並行させるなら作業場所（worktree）を分け、レビューは作った本人と別セッションに。/goalの停止条件はごまかせない形で書くのが要点です。",
+      "sourceName": "Christian Vismara（個人ブログ）",
+      "sourceUrl": "https://christianvismara.com/software-factory-claude-code"
+    }
+  ]
+}
