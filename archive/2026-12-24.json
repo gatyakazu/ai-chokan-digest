@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-24",
+  "overall": "年末は新モデル競争より「任せたあとの見張りと承認」が主題です。Claudeは上限2倍と期限付きリセット、Codexは自動承認レビューの既定化、DeepMindは実行前の操作検査を進め、活用事例でも半自動・別モデル検算・AIを使わない部分の切り分けが共通しています。",
+  "articles": [
+    {
+      "id": "claude-holiday-double-usage-reset",
+      "title": "Claude有料プラン、上限2倍は1/3まで・無料リセットは12/25 16:59 JST期限",
+      "summary": "Anthropicは12/21から2027/1/3 16:00 PT（日本時間1/4 9:00）まで、対象のPro／Max／Ultra／Team／シート制Enterpriseで使用量が上限に対して半分に数えられる期間限定措置を行っています。対象は12/21 10:00 PTより前に作られたアカウント／組織で、自動適用です。別途、対象者には上限の無料リセット1回分がSettings＞Usageに表示される場合があり、期限は12/24 23:59 PT（日本時間12/25 16:59）です。FreeプランやAPI利用は対象外と報じられています。",
+      "whyItMatters": "試し方：今日中にSettings＞Usageでリセット表示があるか確認を。年末に重い調査・実装を前倒しする好機ですが、1/3以降も同じ上限前提で定期実行を設計しないことが大切です。",
+      "sourceName": "A Minute Tech（Anthropic公式ヘルプを引用、2026-12-23確認）",
+      "sourceUrl": "https://aminutetech.com/articles/claude-opus-5-6-sonnet-5-6/"
+    },
+    {
+      "id": "codex-cli-0180-auto-review",
+      "title": "Codex CLI 0.180.0、自動承認レビューが既定化しexecに--effort追加",
+      "summary": "OpenAIは12/23、Codex CLI 0.180.0を公開しました。codex exec／codex reviewで--effortにより推論の深さをその場で指定でき、対象のworkspace-writeセッションでは自動承認レビューが既定になります。長時間かかるMCPタスクを完了まで追い、TUIとexecの両方で進捗を表示する機能も入りました。",
+      "whyItMatters": "試し方：レビューだけ--effort high、日常の定型実行は低め、とスクリプト側で切り替えられます。自動承認が既定化する分、昇格コマンドや外部送信を自分で承認したい場合は設定でレビュアーを固定しておく確認が必要です。",
+      "sourceName": "After Gradient（公式GitHubリリースノートまとめ、2026-12-23）",
+      "sourceUrl": "https://aftergradient.com/news/2026/12/codex-cli-0-178-to-0-180-release-notes"
+    },
+    {
+      "id": "deepmind-security-oversight-agent",
+      "title": "Google DeepMind、エージェントの操作を実行前に検査する監視エージェントを初期展開",
+      "summary": "Google DeepMindは12/21、プロンプトや出力だけでなく、コマンド実行やリンクアクセスなど実際の操作を実行前に検査する「セキュリティ監視エージェント」の初期評価とホワイトペーパーを公開しました。固定ルールとセキュリティツールを中心に、必要な場面だけAI推論を使い、許可／人間に確認／拒否を判定します。社内では数千万件規模の開発者操作を保護し、約99%は中断なく通過したとしています。個人向けにはAntigravityのAutoモードとGeminiアプリのコード実行で初期展開が始まっています。数値はGoogle自身のテスト条件での結果で、日本での提供範囲は未明記です。",
+      "whyItMatters": "試し方：自分の定期実行でも「読み取りは自動、外部送信・削除・未知サイトへの送信は確認」という操作単位の線引きが参考になります。AI監視だけに頼らず、固定ルールで大半を決める設計が要点です。",
+      "sourceName": "さいとうテックプラス（Google DeepMind公式発表の要約、2026-12-23）",
+      "sourceUrl": "https://saitotechplus.com/pages/ai-news/20261222-bringing-real-time-security-oversight-to-ai-agents-1sp0hw.html"
+    },
+    {
+      "id": "lm-studio-bionic-ios-remote",
+      "title": "LM Studio「Bionic」iPhone／iPad版、PC上のエージェントを外出先から承認・確認",
+      "summary": "LM Studioは12/22、エージェントアプリBionicのiPhone／iPad版を公開しました。Mac／PC／サーバー側で動くエージェントのセッションを、Tailscale基盤の暗号化接続LM Link経由でスマホから開始・再開し、出力やファイル差分を見てツール呼び出しを承認できます。単体ではクラウド／ローカル／Appleのオンデバイスモデルとのチャットや音声入力にも対応します。Android版の案内は確認できていません。",
+      "whyItMatters": "試し方：iPhone利用者向けですが、「作業はPC、承認だけスマホ」という形は長時間タスクの止まり方を減らす型として参考になります。スマホが承認ボタンになる分、普段使いPCをそのままホストにするかは慎重に。",
+      "sourceName": "LM Studio公式ブログ（2026-12-22）",
+      "sourceUrl": "https://lmstudio.ai/blog/bionic-ios"
+    },
+    {
+      "id": "qiita-nonengineer-claude-code-half-year",
+      "title": "非エンジニアが半年でClaude Codeに任せた業務：定期実行＋Slack承認＋学習ループ",
+      "summary": "誰が：ビジネスサイドのマネジメントと実務を担う非エンジニア（Qiita、12/23公開）。何に使って：Claude CodeにSlack・Gmail・Googleカレンダー／ドライブ・GitHub・CRM・BI等をつなぎ、スキル約70個、ローカルとクラウド各約25本の定期実行で、メールや会議文字起こしから判断材料と対応の下書きを準備させています。結果は自分宛てSlack DMに届き、スタンプで承認／否認します。どう役立ったか：相手がいる対応は下書きまでに留める半自動化に加え、下書きと自分の最終版の差分を夜に突き合わせてルールを作り直す学習ループで、定型対応はほとんど手直し不要になったと報告しています。",
+      "whyItMatters": "参考ポイント：定期実行にはジョブごとに許可ツール一覧を渡し、送信や共有設定変更など取り返しのつかない操作を一覧に入れない、という権限設計が具体的です。AI朝刊のような定期ジョブにも、許可範囲を明示する形で応用できます。",
+      "sourceName": "Qiita（活用記事、2026-12-23）",
+      "sourceUrl": "https://qiita.com/yatabekei/items/645ad4a00e39ba264ae7"
+    },
+    {
+      "id": "note-receipt-expense-no-ai-tool",
+      "title": "レシート写真から経費集計まで：作るのはClaude Code、集計道具の中にはAIを入れない",
+      "summary": "誰が：個人でAIエージェント実装を記録しているPoLo_99氏（note、12/23公開）。何に使って：12/16〜21にClaude Codeと一緒に、科目付き経費表をダブルクリックで月ごと・科目ごとに合計しExcelで開けるCSVを出す道具を作りました。レシート写真から経費表作成、科目分け、集計まで3つの道具でつながります。どう役立ったか：集計は足し算だけなので道具内ではAIを使わず、未定・読めない行は黙って捨てず一覧で出し、手計算の合計53,473円と一致を確認しています。科目が正しいかは人が見る前提です。",
+      "whyItMatters": "参考ポイント：「作るときはAI、できた道具の中は決定的なコード」という分け方は、パチ収支のような金額計算にもそのまま効きます。完成条件を先に4つ決めてから作り始める進め方も真似しやすい点です。",
+      "sourceName": "note（PoLo_99氏、2026-12-23）",
+      "sourceUrl": "https://note.com/polo_99/n/n988d77117546"
+    },
+    {
+      "id": "pardesco-claude-codex-orchestration-log",
+      "title": "Claude Code指揮＋Codex作業員の実測ログ：4日で108件、初回成功74%",
+      "summary": "誰が：AIエンジニアのRandall Morgan氏（Studio Pardesco、12/22までの記録を公開）。何に使って：Claude Code（Opus 5.6）が仕事を分けて指示書を書き、Codex等が専用git worktreeで実装し、書いていない別モデルがレビュー、Pythonスクリプトが試行回数や禁止コマンドを管理します。どう役立ったか：12/19〜22の4日間で108件中80件が初回成功（74%）、作業時間30.9時間を実時間15.1時間に収めた一方、最大の遅れは自分の返信待ち約110時間だったと率直に記録しています。1人の小規模サンプルである点は本人も明記しています。",
+      "whyItMatters": "参考ポイント：指示書の8項目（目的／担当ファイル／完了条件／証明コマンド／期待結果／試行上限／停止条件／返す証拠）と、「完了報告ではなく証明コマンドを再実行して確認する」姿勢が肝です。マルチエージェント相談を一段具体化する型として使えます。",
+      "sourceName": "Studio Pardesco（活用記事）",
+      "sourceUrl": "https://studio.pardesco.com/agent-orchestration"
+    },
+    {
+      "id": "gpt-ada-two-unreal-games",
+      "title": "GPT-Adaで2週間でUnrealの遊べる試作2本：OpenAIのゲーム開発事例",
+      "summary": "誰が：OpenAIの小規模チームと、映画『CRITTERZ』制作側のNative Foreign／Amersia、助言役のEpic Games関係者。何に使って：Voyagerで先行提供中のGPT-AdaをCodexで使い、映画の世界を遊べる形にした『CRITTERZ』と、Unreal Engine 5.9でゼロから作った破壊系試作『Bite Size Town』を約2週間で作りました。どう役立ったか：複数案の遊べる版を1日で試して数十案から選べたこと、木製アヒルの破片・内部の木目・物理設定・アニメーションを4時間で作ったこと（通常は職人の1週間分とOpenAIは主張）を挙げています。どちらも研究プレビューで、数値はOpenAI自身の報告です。一般利用はまだできません。",
+      "whyItMatters": "参考ポイント：完成品を一発で狙わず「遊べる試作を量産して選ぶ」進め方は、アプリやSpaceの試作にも応用できます。ただし先行提供モデルと専門家の助言が前提の事例として割り引いて読む必要があります。",
+      "sourceName": "Emergent（OpenAI発表の報道、2026-12-23）",
+      "sourceUrl": "https://emergent.sh/news/gpt-ada-builds-two-playable-games-two-weeks"
+    }
+  ]
+}
