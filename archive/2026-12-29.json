@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "overall": "年末は大きな新モデルより、エージェントを「止められる・確認できる」形にする更新が目立ちます。活用事例でも、共有フォルダや計算済みデータ、項目ごとの抽出指示など、任せる範囲を先に決める工夫が共通しています。",
+  "articles": [
+    {
+      "id": "chatgpt-codex-sound-generation",
+      "title": "ChatGPTとCodexで効果音・環境音・インスト曲・音声を生成：有料プラン、Workで利用",
+      "summary": "OpenAI公式ヘルプによると、ChatGPTとCodexで効果音、環境音、インスト音楽、合成音声をステレオで生成し、動画やアニメ、ゲームなどに重ねられます。「雨音を小さくして雷を2秒遅らせて」のように言葉で直せます。全世界の有料プラン（Web・デスクトップ）で、ChatGPTでは高推論のWorkが必要でInstantでは使えません。歌・歌詞・声の複製、既存音声の編集やノイズ除去、API利用は未対応です。",
+      "whyItMatters": "試し方：短い動画やゲームの場面を1つ選び、背景音→効果音→音声の順に重ねると調整しやすくなります。生成物は必ず自分で聞いて確認してください。",
+      "sourceName": "OpenAI公式ヘルプ（2026-12-28更新確認）",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+      "id": "github-copilot-jetbrains-cron-mcp",
+      "title": "GitHub Copilot for JetBrains：cron定期実行（プレビュー）とMCPの途中質問に対応",
+      "summary": "GitHubは12/24、JetBrains向けCopilotにAutomationsのcronトリガーを追加しました。決まった時刻にタスクを始め、実行中でも詳細画面から止められます。あわせて、MCPサーバーが作業途中で入力を求めたとき、チャット内のフォームやブラウザのリンクで答えたり、断ったりできるようになりました。ツール実行の承認では、断って理由を伝えるCommentや、コマンドをコピーして確認する選択肢も増えています。",
+      "whyItMatters": "試し方：定期実行は、まず止め方と確認方法を決めてから小さな点検作業で試すのが安全です。途中で人に聞ける仕組みは、全部自動か全部手作業かの二択を避けられます。",
+      "sourceName": "GitHub公式Changelog（2026-12-24）",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    },
+    {
+      "id": "hermes-agent-1-1-1",
+      "title": "Hermes Agent 1.1.1：モバイルのサインイン不具合を修正、更新前に権限確認を",
+      "summary": "オープンソースのHermes Agentは12/23に1.1.0、12/24に修正版1.1.1を公開しました。1.1では最大16手先まで操作を計画するパソコン操作、動画生成、プラグインSDK（ベータ）などが加わり、1.1.1ではモバイルアプリのサインイン不具合が直されています。一方で、外部カタログからのスキル取得が止まるなど既定の動きも変わるため、日常作業を任せている場合は更新前の確認が必要です。",
+      "whyItMatters": "試し方：使う場合は設定をバックアップし、送信などの権限と古いスキルの入手元を確認してから、小さな作業で試してください。速さの数値は開発側の測定で、独立した検証ではありません。",
+      "sourceName": "Hermes Agent公式リリース（GitHub、2026-12-24）",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1"
+    },
+    {
+      "id": "dots-duet-role-sharing-note",
+      "title": "DotsとDuetを入れて3週間：伝言役より「抜け漏れ探し」と朝の判断材料に落ち着いた",
+      "summary": "誰が：Claude Code・ChatGPT・Codexで副業を回す60代会社員のnote記事（12/28更新）。何に使って：ChatGPTのDotsを連絡・進行役、ClaudeのDuetを毎朝6:50の朝ブリーフ担当として試しました。どう役立ったか：共有フォルダに資料を置くと伝言役は不要になり、Dotsは抜け漏れ探しへ、Duetは予定・期限・決めることの提示へ役割が移りました。まとめ役は手元の資料を直接読めるClaude Codeが向いていた、という実感も書かれています。",
+      "whyItMatters": "参考ポイント：エージェントを増やす前に、共有資料の置き場所と役割分担を決めること。朝の報告には読んだメモの日付を書かせると、古い情報に気づけます。",
+      "sourceName": "note「コヨーテのnote」（活用記事、2026-12-28更新）",
+      "sourceUrl": "https://note.com/limber_pipit8968/n/nd67b414b6740"
+    },
+    {
+      "id": "senshu-ikeda-bank-bellsalesai",
+      "title": "池田泉州銀行、商談記録をAIで抽出してCRMへ自動連携：「手入力を前提にしない」設計",
+      "summary": "誰が：池田泉州銀行（ベルフェイス公開の導入事例、12/25発表）。何に使って：Salesforce入力エージェントbellSalesAIで商談内容から必要項目を抽出し、新CRMへ自動で記録する運用を構築しました。どう役立ったか：旧CRMではコピー＆ペーストが必要で項目を絞らざるを得ませんでしたが、自動連携で項目を増やしても担当者の操作は変わらなくなり、現場からは要約はほぼ修正不要との声があるとされます。長時間商談の抽出は指示文の見直しを継続中です。",
+      "whyItMatters": "参考ポイント：要約を1つ作らせるより、記録項目ごとに抽出指示を決めると品質が安定します。まず記録の自動化・標準化という土台を作る順序も真似できます。",
+      "sourceName": "ベルフェイス発表の事例紹介（2026-12-25）",
+      "sourceUrl": "https://digi-media.jp/archives/14365"
+    },
+    {
+      "id": "topcon-copilot-studio-mvp",
+      "title": "トプコン、経営管理の問い合わせAIを約2か月で構築：金額は計算済みデータから答えさせる",
+      "summary": "誰が：トプコンの経営管理業務（Beyont発表、12/25）。何に使って：Power Automateで閲覧範囲別のExcel（16分類×2種）を毎日自動生成し、Copilot StudioのAIエージェントがTeamsの質問に根拠付きで答える仕組みを約2か月で作りました。どう役立ったか：AIにExcelを直接読ませず計算済みデータを検索させることで金額の推測を防ぎ、閲覧権限の範囲内で施策名や金額を示す設計になっています。効果の数値は公表されていません。",
+      "whyItMatters": "参考ポイント：定型の生成・計算は自動化に、質問への回答はAIに、と役割を分けること。数字を扱うときは、AIに計算させず確定済みの値を引かせるのが要点です。",
+      "sourceName": "Beyont発表（朝日新聞デジタルマガジン＆[and]掲載、2026-12-25）",
+      "sourceUrl": "https://www.asahi.com/and/pressrelease/17163896"
+    },
+    {
+      "id": "claude-code-memo-vs-continue-note",
+      "title": "Claude Codeへの頼み方3通りを実験：要点メモで頼み直すと正解数が安定",
+      "summary": "誰が：PCおまかせ手順帳（noteの検証記事）。何に使って：架空の町内会資料10ファイルへの同じ10問を、同じ会話で続ける／要点メモを作らせて新しく頼む／毎回まっさらに頼む、の3通りで各3回試し、自動スクリプトで正解表と照合しました。どう役立ったか：正解と同じ答えは要点メモ方式が3回とも8問で安定し、続ける方式は8・7・10問、毎回新しくは6・7・7問でした。架空資料・特定版での結果で、一般化には限界があります。",
+      "whyItMatters": "参考ポイント：長い作業では、要点メモを残して新しい会話で頼み直す形が再現しやすくなります。自分の作業でも、メモに日付と版を残すと後で確かめられます。",
+      "sourceName": "note「PCおまかせ手順帳」（活用・検証記事）",
+      "sourceUrl": "https://note.com/pcomakase_tejun/n/ne6725c035cf9"
+    }
+  ]
+}
