@@ -1,1 +1,62 @@
-{"date": "2026-12-28", "overall": "年末の週末は新モデル発表より「つなぎ方・任せ方の設計」が中心でした。モデル自動選択やMCPの利用条件、買い物エージェントの入口をめぐる交渉が進み、活用事例では受付役・照合・下書き止めなど、失敗に気づける仕組みが共通しています。", "articles": [{"id": "vercel-auto-routing-ai-gateway", "title": "Vercel、AI Gatewayに「Auto Routing」公開ベータ：難しさでモデルを自動選択、キャッシュは壊さない", "summary": "Vercelは12/26、AI GatewayでモデルID「vercel/auto」を使うAuto Routingの公開ベータを発表しました。判定用モデルが依頼をLight／Standard／Advanced／Frontierの4段階に分け、能力とキャッシュ込みの推定コストで振り分けます。会話中は同じモデル・提供元に固定してプロンプトキャッシュを保ち、「一番賢いモデルを使って」等の自然文で上書きもできます。AI SDK 6以降とOpenAI／Anthropic互換APIに対応し、ルーティング追加料金はありませんが判定モデル分は課金され、BYOK（自社キー持ち込み）とバッチ／WebSocketは未対応です。", "whyItMatters": "試し方：自作アプリでモデルを固定しているなら、小さな処理まで高性能モデルに投げていないか見直す材料になります。安いモデルへ毎回切り替えるとキャッシュが切れて逆に高くつく、という設計上の注意が要点です。", "sourceName": "Vercel公式Changelog（2026-12-26）", "sourceUrl": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"}, {"id": "higgsfield-mcp-3-claude-unlimited", "title": "Higgsfield MCP 3.0：Claudeのチャットからアニメ・3D・ゲーム・音楽、無制限枠もMCPで使えるように", "summary": "Higgsfieldは12/27、Claudeのチャット内で脚本・写真・アイデアから映像やゲーム、音楽を作れるMCP 3.0を発表しました。/anime、/3d、/use-roblox、/music、/sfxの5コマンドが案内されています。あわせて12/26に利用条件が変わり、有料プランのUnlimitedモデルと無料生成枠が、Webサイトと同じ条件でClaude／Cowork／ChatGPTのMCPでも使えるようになりました。ただし無料枠は「使って」と明示したときだけ使われ、Claude CodeやCLIでは従来どおりクレジットが引かれます。", "whyItMatters": "試し方：有料プラン利用者は、生成前に「無料枠で」と言う一言が料金を左右します。エージェント経由の生成は、どの入口から頼むかで課金条件が変わる点を確認してから使うのが安全です。", "sourceName": "Higgsfield発表の報道（2026-12-27）／公式ヘルプ更新12/26", "sourceUrl": "https://aitopmix.com/news/higgsfield-unlimited-mcp-claude-chatgpt-december-2026/"}, {"id": "amazon-meta-openai-shopping-agent-talks", "title": "Amazon、MetaとOpenAIの買い物エージェント受け入れを交渉中：Museも対象、まだ合意なし", "summary": "Financial Timesが12/25、AmazonがMetaとOpenAIのAIエージェントを自社ストアにつなぐ交渉をしていると報じました。進みは遅く、合意はまだありません。争点は買い物データの共有範囲と、将来の手数料です。現在Amazonが正式に受け入れている外部エージェントはInstinct（12/21開始）のみで、商品推薦までで購入はAmazon側で行います。MetaのMuseとOpenAIのdotsは現時点ではブロックされたままと報じられています。", "whyItMatters": "見方：MuseでAmazonの買い物を任せられるようになるかは、この交渉次第です。Instinct型（推薦はエージェント、決済は店側）が当面の型になりそうで、今日から使える変化はありません。", "sourceName": "Financial Times報道の要約（2026-12-25報道、9to5Amazon 12/27）", "sourceUrl": "https://9to5amazon.com/amazon-openai-meta-ai-shopping-agents-talks-chatgpt-muse-what-we-know/"}, {"id": "colopl-william-agent-hub", "title": "コロプラ、全社AIエージェントの受付役「William」：週1,000時間削減の見込み、1人月4ドル弱", "summary": "誰が：モバイルゲームのコロプラ（Google Cloud公式ブログの導入事例、12/25公開）。何に使って：チームごとに作られたAIエージェントを残したまま、依頼を受け付けて適したエージェントへ振り分ける受付役「William」を新設し、エージェント同士はオープン標準A2Aでつないでいます。社員のAI利用率はほぼ100%、現場発の自動化ツールは1,000個超とされます。どう役立ったか：削減効果は1人あたり週2時間、利用者約500人で週1,000時間の見込み（実績ではなく見込み）で、LLM・インフラ費用は1人あたり月4ドル弱と説明されています。", "whyItMatters": "参考ポイント：道具が増えたら統合し直すのではなく、「入口を1つにして振り分ける」形が効きます。自分の定期ジョブやスキルが増えたときも、まず一覧と入口を用意すると探す手間が減ります。", "sourceName": "Google Cloud公式ブログ導入事例（2026-12-25）", "sourceUrl": "https://cloud.google.com/blog/ja/topics/customers/colopl-builds-company-wide-ai-agent-platform-on-google-cloud?hl=ja"}, {"id": "claude-code-creator-12-tips-solo-president", "title": "Claude Code開発者の使い方12項目を文系ひとり社長が実践：すぐ使えたのは6つ", "summary": "誰が：業務の8割をAIに任せるという文系ひとり社長の宮さん（note、12/26公開）。何に使って：Claude Code開発者Boris Cherny氏が12/23に投稿した使い方12項目を、記事・資料・動画・営業の仕事に置き換えて試しました。どう役立ったか：すぐ使えたのは6つで、自己点検スキル（拡大して数えて書き出す）、共通の決まり文書、Gmail・カレンダー・ドライブ・Notionの連携などが挙げられています。27の仕事のクラウド移行は進行中で、会社向け契約が要る2機能は使えなかったと正直に書かれています。", "whyItMatters": "参考ポイント：開発者向けの助言も「付きっきりをやめて大きく任せる」準備として読み替えられます。特に、見せる前に自分で点検させる手順と、共通ルールを1文書に置く形はすぐ真似できます。", "sourceName": "note「宮さん」（活用記事、2026-12-26）", "sourceUrl": "https://note.com/leapre/n/na814a762f092"}, {"id": "chatgpt-dots-practical-guide-gihyo", "title": "ChatGPT「dots」活用法：会場探しから提案文、毎朝8時の予定確認まで一度に頼む", "summary": "誰が：技術評論社gihyo.jpの連載（12月下旬公開、4大AIエージェント比較表付き）。何に使って：ChatGPTの自分専用エージェント「dot」に、条件付きの貸し会議室探しと比較表＋上司への提案文、平日毎朝8時の予定・返信待ち連絡のまとめ、Gmailとカレンダーを見た返信下書き、の3例を頼む手順と指示文を示しています。どう役立ったか：実測数値ではなく手順の提示ですが、チャットを閉じても作業が続くこと、送信・購入前に確認させる設定、専用メールアドレスへ転送して頼む方法まで具体的に書かれています。Plusプランでも12月から順次提供とされます。", "whyItMatters": "参考ポイント：頼み方の型は「条件＋作ってほしい成果物＋不明なら要確認と書く」。毎朝の予定確認のように、変更点と返信待ちを先に言わせると確認が速くなります。", "sourceName": "gihyo.jp（活用記事、2026-12月下旬）", "sourceUrl": "https://gihyo.jp/article/2026/12/4-major-ai-agents-2027-01"}, {"id": "claude-code-office-8-tasks-ledger", "title": "経理・事務8業務をClaude Codeで自動化：4時間5分→12分、鍵は台帳と照合", "summary": "誰が：AIリモートワーカー代表の佐々木優希氏（note、12/10公開の自社実録）。何に使って：CRM入力、議事録、フォローメール下書き、一次返信、稟議サマリー、競合チェック、リード集計、週次振り返りの8業務を、時刻・着信をきっかけにClaude Codeが台帳を読んで作り、人は確認だけする形に組みました。どう役立ったか：1件ずつ1回で4時間5分が12分（自社実測、短縮率95%）。失敗談として、作ったはずの下書き8本が無いまま3週間気づかなかったこと、台帳が716KBに膨らんだこと、二重実行が挙げられ、対策は記録と実物の毎日の照合でした。", "whyItMatters": "参考ポイント：作る処理より先に「記録と照合」を作ること。金額・宛先は台帳の値だけ使わせ、送信は下書き止めにする線引きは、自分の定期ジョブにもそのまま応用できます。", "sourceName": "note「佐々木優希」（活用記事、2026-12-10）", "sourceUrl": "https://note.com/ai_remote_worker/n/n820c6544e44e"}]}
+{
+  "date": "2026-12-29",
+  "overall": "年末は大きな新モデルより、エージェントを「止められる・確認できる」形にする更新が目立ちます。活用事例でも、共有フォルダや計算済みデータ、項目ごとの抽出指示など、任せる範囲を先に決める工夫が共通しています。",
+  "articles": [
+    {
+      "id": "chatgpt-codex-sound-generation",
+      "title": "ChatGPTとCodexで効果音・環境音・インスト曲・音声を生成：有料プラン、Workで利用",
+      "summary": "OpenAI公式ヘルプによると、ChatGPTとCodexで効果音、環境音、インスト音楽、合成音声をステレオで生成し、動画やアニメ、ゲームなどに重ねられます。「雨音を小さくして雷を2秒遅らせて」のように言葉で直せます。全世界の有料プラン（Web・デスクトップ）で、ChatGPTでは高推論のWorkが必要でInstantでは使えません。歌・歌詞・声の複製、既存音声の編集やノイズ除去、API利用は未対応です。",
+      "whyItMatters": "試し方：短い動画やゲームの場面を1つ選び、背景音→効果音→音声の順に重ねると調整しやすくなります。生成物は必ず自分で聞いて確認してください。",
+      "sourceName": "OpenAI公式ヘルプ（2026-12-28更新確認）",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+      "id": "github-copilot-jetbrains-cron-mcp",
+      "title": "GitHub Copilot for JetBrains：cron定期実行（プレビュー）とMCPの途中質問に対応",
+      "summary": "GitHubは12/24、JetBrains向けCopilotにAutomationsのcronトリガーを追加しました。決まった時刻にタスクを始め、実行中でも詳細画面から止められます。あわせて、MCPサーバーが作業途中で入力を求めたとき、チャット内のフォームやブラウザのリンクで答えたり、断ったりできるようになりました。ツール実行の承認では、断って理由を伝えるCommentや、コマンドをコピーして確認する選択肢も増えています。",
+      "whyItMatters": "試し方：定期実行は、まず止め方と確認方法を決めてから小さな点検作業で試すのが安全です。途中で人に聞ける仕組みは、全部自動か全部手作業かの二択を避けられます。",
+      "sourceName": "GitHub公式Changelog（2026-12-24）",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    },
+    {
+      "id": "hermes-agent-1-1-1",
+      "title": "Hermes Agent 1.1.1：モバイルのサインイン不具合を修正、更新前に権限確認を",
+      "summary": "オープンソースのHermes Agentは12/23に1.1.0、12/24に修正版1.1.1を公開しました。1.1では最大16手先まで操作を計画するパソコン操作、動画生成、プラグインSDK（ベータ）などが加わり、1.1.1ではモバイルアプリのサインイン不具合が直されています。一方で、外部カタログからのスキル取得が止まるなど既定の動きも変わるため、日常作業を任せている場合は更新前の確認が必要です。",
+      "whyItMatters": "試し方：使う場合は設定をバックアップし、送信などの権限と古いスキルの入手元を確認してから、小さな作業で試してください。速さの数値は開発側の測定で、独立した検証ではありません。",
+      "sourceName": "Hermes Agent公式リリース（GitHub、2026-12-24）",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1"
+    },
+    {
+      "id": "dots-duet-role-sharing-note",
+      "title": "DotsとDuetを入れて3週間：伝言役より「抜け漏れ探し」と朝の判断材料に落ち着いた",
+      "summary": "誰が：Claude Code・ChatGPT・Codexで副業を回す60代会社員のnote記事（12/28更新）。何に使って：ChatGPTのDotsを連絡・進行役、ClaudeのDuetを毎朝6:50の朝ブリーフ担当として試しました。どう役立ったか：共有フォルダに資料を置くと伝言役は不要になり、Dotsは抜け漏れ探しへ、Duetは予定・期限・決めることの提示へ役割が移りました。まとめ役は手元の資料を直接読めるClaude Codeが向いていた、という実感も書かれています。",
+      "whyItMatters": "参考ポイント：エージェントを増やす前に、共有資料の置き場所と役割分担を決めること。朝の報告には読んだメモの日付を書かせると、古い情報に気づけます。",
+      "sourceName": "note「コヨーテのnote」（活用記事、2026-12-28更新）",
+      "sourceUrl": "https://note.com/limber_pipit8968/n/nd67b414b6740"
+    },
+    {
+      "id": "senshu-ikeda-bank-bellsalesai",
+      "title": "池田泉州銀行、商談記録をAIで抽出してCRMへ自動連携：「手入力を前提にしない」設計",
+      "summary": "誰が：池田泉州銀行（ベルフェイス公開の導入事例、12/25発表）。何に使って：Salesforce入力エージェントbellSalesAIで商談内容から必要項目を抽出し、新CRMへ自動で記録する運用を構築しました。どう役立ったか：旧CRMではコピー＆ペーストが必要で項目を絞らざるを得ませんでしたが、自動連携で項目を増やしても担当者の操作は変わらなくなり、現場からは要約はほぼ修正不要との声があるとされます。長時間商談の抽出は指示文の見直しを継続中です。",
+      "whyItMatters": "参考ポイント：要約を1つ作らせるより、記録項目ごとに抽出指示を決めると品質が安定します。まず記録の自動化・標準化という土台を作る順序も真似できます。",
+      "sourceName": "ベルフェイス発表の事例紹介（2026-12-25）",
+      "sourceUrl": "https://digi-media.jp/archives/14365"
+    },
+    {
+      "id": "topcon-copilot-studio-mvp",
+      "title": "トプコン、経営管理の問い合わせAIを約2か月で構築：金額は計算済みデータから答えさせる",
+      "summary": "誰が：トプコンの経営管理業務（Beyont発表、12/25）。何に使って：Power Automateで閲覧範囲別のExcel（16分類×2種）を毎日自動生成し、Copilot StudioのAIエージェントがTeamsの質問に根拠付きで答える仕組みを約2か月で作りました。どう役立ったか：AIにExcelを直接読ませず計算済みデータを検索させることで金額の推測を防ぎ、閲覧権限の範囲内で施策名や金額を示す設計になっています。効果の数値は公表されていません。",
+      "whyItMatters": "参考ポイント：定型の生成・計算は自動化に、質問への回答はAIに、と役割を分けること。数字を扱うときは、AIに計算させず確定済みの値を引かせるのが要点です。",
+      "sourceName": "Beyont発表（朝日新聞デジタルマガジン＆[and]掲載、2026-12-25）",
+      "sourceUrl": "https://www.asahi.com/and/pressrelease/17163896"
+    },
+    {
+      "id": "claude-code-memo-vs-continue-note",
+      "title": "Claude Codeへの頼み方3通りを実験：要点メモで頼み直すと正解数が安定",
+      "summary": "誰が：PCおまかせ手順帳（noteの検証記事）。何に使って：架空の町内会資料10ファイルへの同じ10問を、同じ会話で続ける／要点メモを作らせて新しく頼む／毎回まっさらに頼む、の3通りで各3回試し、自動スクリプトで正解表と照合しました。どう役立ったか：正解と同じ答えは要点メモ方式が3回とも8問で安定し、続ける方式は8・7・10問、毎回新しくは6・7・7問でした。架空資料・特定版での結果で、一般化には限界があります。",
+      "whyItMatters": "参考ポイント：長い作業では、要点メモを残して新しい会話で頼み直す形が再現しやすくなります。自分の作業でも、メモに日付と版を残すと後で確かめられます。",
+      "sourceName": "note「PCおまかせ手順帳」（活用・検証記事）",
+      "sourceUrl": "https://note.com/pcomakase_tejun/n/ne6725c035cf9"
+    }
+  ]
+}
